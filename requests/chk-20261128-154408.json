@@ -1,0 +1,33 @@
+{
+ "ok": true,
+ "requestId": "chk-20261128-154408",
+ "finishedAt": "2026-11-28T15:44:35Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "theresafin1-vintage-y2k-burton-snowboard-womens-304b",
+   "key": "depop:theresafin1-vintage-y2k-burton-snowboard-womens-304b",
+   "url": "https://www.depop.com/products/theresafin1-vintage-y2k-burton-snowboard-womens-304b/",
+   "checkedAt": "2026-11-28T15:44:33Z",
+   "ok": true,
+   "status": "ok",
+   "sold": false,
+   "inStock": true,
+   "title": "Vintage Y2K Burton Snowboard Women's White Graphic...",
+   "brand": "Burton",
+   "price": 18.55,
+   "shipping": 6.0,
+   "shippingKnown": false,
+   "buyerFee": 1.93,
+   "tax": 2.0,
+   "totalCost": 28.47,
+   "size": "XL (14-16)",
+   "condition": "Used",
+   "seller": "theresafind",
+   "photo": "https://media-photos.depop.com/b1/238955037/4965281159_10120a1e80554d968f850b74fae9d11b/P0.jpg",
+   "max": 26.8,
+   "verdict": "TOO HIGH: 28.47 total is over your max 26.80"
+  }
+ ]
+}
