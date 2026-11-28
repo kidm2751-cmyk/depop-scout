@@ -1,33 +1,18 @@
 {
- "ok": true,
- "requestId": "chk-20261128-181522",
- "finishedAt": "2026-11-28T18:16:25Z",
+ "ok": false,
+ "requestId": "chk-20261128-181631",
+ "finishedAt": "2026-11-28T18:17:27Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "theresafin1-vintage-y2k-burton-snowboard-womens-304b",
-   "key": "depop:theresafin1-vintage-y2k-burton-snowboard-womens-304b",
-   "url": "https://www.depop.com/products/theresafin1-vintage-y2k-burton-snowboard-womens-304b/",
-   "checkedAt": "2026-11-28T18:15:52Z",
-   "ok": true,
-   "status": "ok",
-   "sold": false,
-   "inStock": true,
-   "title": "Vintage Y2K Burton Snowboard Women's White Graphic...",
-   "brand": "Burton",
-   "price": 17.0,
-   "shipping": 6.0,
-   "shippingKnown": false,
-   "buyerFee": 1.85,
-   "tax": 1.84,
-   "totalCost": 26.69,
-   "size": "US 5.5",
-   "condition": "Used",
-   "seller": "theresafind",
-   "photo": "https://media-photos.depop.com/b1/238955037/4965281159_10120a1e80554d968f850b74fae9d11b/P0.jpg",
-   "max": 26.8,
-   "verdict": "OK: 26.69 total is at or under your max 26.80"
+   "slug": "dinguo627-kith-classics-gray-workout-hoodie-a162",
+   "key": "depop:dinguo627-kith-classics-gray-workout-hoodie-a162",
+   "url": "https://www.depop.com/products/dinguo627-kith-classics-gray-workout-hoodie-a162/",
+   "checkedAt": "2026-11-28T18:17:04Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
   }
  ]
 }
