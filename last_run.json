@@ -1,18 +1,33 @@
 {
- "ok": false,
- "requestId": "chk-20261128-171505",
- "finishedAt": "2026-11-28T17:15:52Z",
+ "ok": true,
+ "requestId": "chk-20261128-171611",
+ "finishedAt": "2026-11-28T17:16:45Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "tjp1i_433-green-fruit-of-the-loom-de2e",
-   "key": "depop:tjp1i_433-green-fruit-of-the-loom-de2e",
-   "url": "https://www.depop.com/products/tjp1i_433-green-fruit-of-the-loom-de2e/",
-   "checkedAt": "2026-11-28T17:15:30Z",
-   "ok": false,
-   "status": "not_found",
-   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+   "slug": "jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
+   "key": "depop:jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
+   "url": "https://www.depop.com/products/jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7/",
+   "checkedAt": "2026-11-28T17:16:44Z",
+   "ok": true,
+   "status": "ok",
+   "sold": false,
+   "inStock": true,
+   "title": "Y2K Burton snowboard shirt \nWoman\u2019s small \n\nFrom...",
+   "brand": "Burton",
+   "price": 21.7,
+   "shipping": 6.0,
+   "shippingKnown": false,
+   "buyerFee": 2.08,
+   "tax": 2.32,
+   "totalCost": 32.1,
+   "size": "L",
+   "condition": "Used",
+   "seller": "jace_mhm",
+   "photo": "https://media-photos.depop.com/b1/499933322/4609408539_97849c1a6ebe4796b76518a4c763697c/P0.jpg",
+   "max": 23.69,
+   "verdict": "TOO HIGH: 32.10 total is over your max 23.69"
   }
  ]
 }
