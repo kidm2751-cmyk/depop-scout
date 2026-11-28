@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261128-172452",
- "finishedAt": "2026-11-28T17:26:05Z",
+ "requestId": "chk-20261128-172619",
+ "finishedAt": "2026-11-28T17:27:21Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "dinguo627-kith-classics-gray-workout-hoodie-a162",
-   "key": "depop:dinguo627-kith-classics-gray-workout-hoodie-a162",
-   "url": "https://www.depop.com/products/dinguo627-kith-classics-gray-workout-hoodie-a162/",
-   "checkedAt": "2026-11-28T17:25:40Z",
+   "slug": "1z_sells-vintage-disney-goofy-hoodie-good-707e",
+   "key": "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e",
+   "url": "https://www.depop.com/products/1z_sells-vintage-disney-goofy-hoodie-good-707e/",
+   "checkedAt": "2026-11-28T17:26:57Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
