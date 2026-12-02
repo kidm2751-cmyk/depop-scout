@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261202-151811",
- "finishedAt": "2026-12-02T15:19:19Z",
+ "requestId": "chk-20261202-152003",
+ "finishedAt": "2026-12-02T15:21:32Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
-   "key": "depop:karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
-   "url": "https://www.depop.com/products/karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f/",
-   "checkedAt": "2026-12-02T15:18:56Z",
+   "slug": "lamodamarket-grey-beavis-and-butthead-crewneck-1de9",
+   "key": "depop:lamodamarket-grey-beavis-and-butthead-crewneck-1de9",
+   "url": "https://www.depop.com/products/lamodamarket-grey-beavis-and-butthead-crewneck-1de9/",
+   "checkedAt": "2026-12-02T15:21:06Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
