@@ -5778,7 +5778,7 @@
  "depop:armanclotheo-antigua-san-diego-padres-sd-10b4": {
   "brand": "Antigua Apparel",
   "buyerFee": 1.4,
-  "checkedAt": "2026-12-02T04:15:49Z",
+  "checkedAt": "2026-12-02T07:15:33Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:armanclotheo-antigua-san-diego-padres-sd-10b4",
@@ -6453,11 +6453,11 @@
  "depop:ishi_bei-navy-gray-starter-michigan-e3a7": {
   "brand": "Starter",
   "buyerFee": 1.7,
-  "checkedAt": "2026-12-02T02:17:07Z",
+  "checkedAt": "2026-12-02T07:17:26Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:ishi_bei-navy-gray-starter-michigan-e3a7",
-  "max": 28.53,
+  "max": 60.0,
   "ok": true,
   "photo": "https://media-photos.depop.com/r1/21330695/5111140502_3a06486d03474b5a8541eafe72cdda17/P0.jpg",
   "platform": "depop",
@@ -6465,7 +6465,7 @@
   "seller": "ishi_boi",
   "shipping": 6.0,
   "shippingKnown": false,
-  "size": "XL",
+  "size": "S",
   "slug": "ishi_bei-navy-gray-starter-michigan-e3a7",
   "sold": false,
   "status": "ok",
@@ -6473,7 +6473,7 @@
   "title": "Navy &amp; Gray Starter Michigan polyester quarter zip...",
   "totalCost": 23.23,
   "url": "https://www.depop.com/products/ishi_bei-navy-gray-starter-michigan-e3a7/",
-  "verdict": "OK: 23.23 total is at or under your max 28.53"
+  "verdict": "OK: 23.23 total is at or under your max 60.00"
  },
  "depop:jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7": {
   "brand": "Burton",
@@ -6801,7 +6801,7 @@
  "depop:karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f": {
   "brand": "Nanamica",
   "buyerFee": 2.45,
-  "checkedAt": "2026-12-02T04:15:18Z",
+  "checkedAt": "2026-12-02T07:15:10Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
@@ -6876,7 +6876,7 @@
  "depop:lamodamarket-grey-beavis-and-butthead-crewneck-1de9": {
   "brand": "Urban Outfitters",
   "buyerFee": 1.7,
-  "checkedAt": "2026-12-02T04:16:12Z",
+  "checkedAt": "2026-12-02T07:16:04Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:lamodamarket-grey-beavis-and-butthead-crewneck-1de9",
@@ -6950,8 +6950,8 @@
  },
  "depop:ma6as_hustle-bear-the-beams-gray-945b": {
   "brand": "Shoe the Bear",
-  "buyerFee": 1.46,
-  "checkedAt": "2026-12-02T03:48:25Z",
+  "buyerFee": 1.4,
+  "checkedAt": "2026-12-02T07:17:06Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:ma6as_hustle-bear-the-beams-gray-945b",
@@ -6959,19 +6959,19 @@
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/209661158/5074356416_25dc895362de45c7ae79cf94b8b1b0b4/P0.jpg",
   "platform": "depop",
-  "price": 9.1,
+  "price": 8.0,
   "seller": "mamas_hustle",
   "shipping": 6.0,
   "shippingKnown": false,
-  "size": "XL",
+  "size": "L",
   "slug": "ma6as_hustle-bear-the-beams-gray-945b",
   "sold": false,
   "status": "ok",
-  "tax": 1.03,
+  "tax": 0.92,
   "title": "Bear the Beams gray &amp; blue abstract wavy line...",
-  "totalCost": 17.58,
+  "totalCost": 16.32,
   "url": "https://www.depop.com/products/ma6as_hustle-bear-the-beams-gray-945b/",
-  "verdict": "OK: 17.58 total is at or under your max 60.00"
+  "verdict": "OK: 16.32 total is at or under your max 60.00"
  },
  "depop:makjylalevins-healing-hands-hh360-noah-cargo-e1a6": {
   "brand": "Healing Hands",
@@ -7101,7 +7101,7 @@
  "depop:modern_c-vintage-cyber-y2k-womens-christian-bffd": {
   "brand": "Christian Audigier",
   "buyerFee": 1.75,
-  "checkedAt": "2026-12-02T04:16:31Z",
+  "checkedAt": "2026-12-02T07:16:26Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:modern_c-vintage-cyber-y2k-womens-christian-bffd",
@@ -7725,8 +7725,8 @@
  },
  "depop:v_rguyen23-pleasures-black-t-shirt-new-without-05ec": {
   "brand": "Pleasures Now",
-  "buyerFee": 1.46,
-  "checkedAt": "2026-12-02T03:48:05Z",
+  "buyerFee": 1.4,
+  "checkedAt": "2026-12-02T07:16:46Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:v_rguyen23-pleasures-black-t-shirt-new-without-05ec",
@@ -7734,7 +7734,7 @@
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/345072715/4865193460_054c140be11c49078eeb88fe13042d0b/P0.jpg",
   "platform": "depop",
-  "price": 9.1,
+  "price": 8.0,
   "seller": "v_nguyen23",
   "shipping": 6.0,
   "shippingKnown": false,
@@ -7742,11 +7742,11 @@
   "slug": "v_rguyen23-pleasures-black-t-shirt-new-without-05ec",
   "sold": false,
   "status": "ok",
-  "tax": 1.03,
+  "tax": 0.92,
   "title": "Pleasures black t-shirt, new without tags, size L...",
-  "totalCost": 17.58,
+  "totalCost": 16.32,
   "url": "https://www.depop.com/products/v_rguyen23-pleasures-black-t-shirt-new-without-05ec/",
-  "verdict": "OK: 17.58 total is at or under your max 60.00"
+  "verdict": "OK: 16.32 total is at or under your max 60.00"
  },
  "depop:vaztarius-eddie-bauer-grey-1936-skyliner-a6e7": {
   "brand": "Eddie Bauer",
