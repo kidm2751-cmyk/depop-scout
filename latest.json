@@ -5627,8 +5627,8 @@
  },
  "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e": {
   "brand": "Disney",
-  "buyerFee": 1.56,
-  "checkedAt": "2026-12-02T01:25:21Z",
+  "buyerFee": 1.5,
+  "checkedAt": "2026-12-02T04:17:30Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e",
@@ -5636,7 +5636,7 @@
   "ok": true,
   "photo": "https://media-photos.depop.com/r1/49197257/5091261965_edd45e3e35f448f0a758edb24760ec48/P0.jpg",
   "platform": "depop",
-  "price": 11.19,
+  "price": 9.99,
   "seller": "13_sells",
   "shipping": 8.0,
   "shippingKnown": false,
@@ -5644,11 +5644,11 @@
   "slug": "1z_sells-vintage-disney-goofy-hoodie-good-707e",
   "sold": false,
   "status": "ok",
-  "tax": 1.24,
+  "tax": 1.12,
   "title": "vintage disney goofy hoodie \n\n\ngood condition...",
-  "totalCost": 21.99,
+  "totalCost": 20.61,
   "url": "https://www.depop.com/products/1z_sells-vintage-disney-goofy-hoodie-good-707e/",
-  "verdict": "OK: 21.99 total is at or under your max 60.00"
+  "verdict": "OK: 20.61 total is at or under your max 60.00"
  },
  "depop:3rdeyethrifts_-vintage-undercover-wear-teal-slip": {
   "brand": "Undercover",
@@ -5778,7 +5778,7 @@
  "depop:armanclotheo-antigua-san-diego-padres-sd-10b4": {
   "brand": "Antigua Apparel",
   "buyerFee": 1.4,
-  "checkedAt": "2026-12-02T01:16:52Z",
+  "checkedAt": "2026-12-02T04:15:49Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:armanclotheo-antigua-san-diego-padres-sd-10b4",
@@ -6103,7 +6103,7 @@
  "depop:daenaclo2et-house-of-cb-blue-sequin-5193": {
   "brand": "House of CB",
   "buyerFee": 1.4,
-  "checkedAt": "2026-12-02T01:19:27Z",
+  "checkedAt": "2026-12-02T04:16:51Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:daenaclo2et-house-of-cb-blue-sequin-5193",
@@ -6203,11 +6203,11 @@
  "depop:dinguo627-kith-classics-gray-workout-hoodie-a162": {
   "brand": "Kith",
   "buyerFee": 1.77,
-  "checkedAt": "2026-11-29T10:55:17Z",
+  "checkedAt": "2026-12-02T04:17:11Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:dinguo627-kith-classics-gray-workout-hoodie-a162",
-  "max": 22.75,
+  "max": 60.0,
   "ok": true,
   "photo": "https://media-photos.depop.com/r1/399859701/5165385730_c960cb235dbd4fdbb9c3dfa98677de73/P0.jpg",
   "platform": "depop",
@@ -6223,7 +6223,7 @@
   "title": "Kith classics gray workout  hoodie size L #kith...",
   "totalCost": 26.73,
   "url": "https://www.depop.com/products/dinguo627-kith-classics-gray-workout-hoodie-a162/",
-  "verdict": "TOO HIGH: 26.73 total is over your max 22.75"
+  "verdict": "OK: 26.73 total is at or under your max 60.00"
  },
  "depop:dripcheccthestore-nike-x-nocta-black-7676": {
   "brand": "NOCTA",
@@ -6801,11 +6801,11 @@
  "depop:karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f": {
   "brand": "Nanamica",
   "buyerFee": 2.45,
-  "checkedAt": "2026-11-29T10:48:53Z",
+  "checkedAt": "2026-12-02T04:15:18Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
-  "max": 47.67,
+  "max": 60.0,
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/49478294/4937628013_4e534e8a7eff4818bc277f3de98e483a/P0.jpg",
   "platform": "depop",
@@ -6821,7 +6821,7 @@
   "title": "Tan vintage Nanamica jacket in size S but fits like...",
   "totalCost": 42.52,
   "url": "https://www.depop.com/products/karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f/",
-  "verdict": "OK: 42.52 total is at or under your max 47.67"
+  "verdict": "OK: 42.52 total is at or under your max 60.00"
  },
  "depop:kasymeborjas14-ksubi-blue-denim-mini-skirt-162c": {
   "brand": "Ksubi",
@@ -6876,7 +6876,7 @@
  "depop:lamodamarket-grey-beavis-and-butthead-crewneck-1de9": {
   "brand": "Urban Outfitters",
   "buyerFee": 1.7,
-  "checkedAt": "2026-12-02T01:17:23Z",
+  "checkedAt": "2026-12-02T04:16:12Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:lamodamarket-grey-beavis-and-butthead-crewneck-1de9",
@@ -7101,7 +7101,7 @@
  "depop:modern_c-vintage-cyber-y2k-womens-christian-bffd": {
   "brand": "Christian Audigier",
   "buyerFee": 1.75,
-  "checkedAt": "2026-12-02T01:17:45Z",
+  "checkedAt": "2026-12-02T04:16:31Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:modern_c-vintage-cyber-y2k-womens-christian-bffd",
