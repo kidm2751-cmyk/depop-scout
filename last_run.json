@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261202-081450",
- "finishedAt": "2026-12-02T08:15:43Z",
+ "requestId": "chk-20261202-081558",
+ "finishedAt": "2026-12-02T08:16:53Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8",
-   "key": "depop:tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8",
-   "url": "https://www.depop.com/products/tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8/",
-   "checkedAt": "2026-12-02T08:15:22Z",
+   "slug": "by_bxitneytf-aritzia-babaton-black-dress-in-4d2b",
+   "key": "depop:by_bxitneytf-aritzia-babaton-black-dress-in-4d2b",
+   "url": "https://www.depop.com/products/by_bxitneytf-aritzia-babaton-black-dress-in-4d2b/",
+   "checkedAt": "2026-12-02T08:16:31Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
