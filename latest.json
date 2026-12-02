@@ -1009,7 +1009,7 @@
   "asin": "B07DHBCRLH",
   "boughtPastMonth": null,
   "brand": "",
-  "checkedAt": "2026-12-02T03:11:53Z",
+  "checkedAt": "2026-12-02T03:28:56Z",
   "coupon": null,
   "deal": null,
   "inStock": true,
@@ -1017,7 +1017,7 @@
   "listPrice": null,
   "listPriceKind": null,
   "lowestIn30Days": false,
-  "max": 45.0,
+  "max": 7.46,
   "ok": true,
   "pctOff": 0.0,
   "photo": "https://m.media-amazon.com/images/I/41lOpQ1wONL._AC_SL1024_.jpg",
@@ -1031,7 +1031,7 @@
   "status": "ok",
   "title": "LEGO Star Wars: BB-9E Keyring 2019",
   "url": "https://www.amazon.com/dp/B07DHBCRLH",
-  "verdict": "OK: 22.77 is at or under your max 45.00"
+  "verdict": "TOO HIGH: 22.77 is over your max 7.46"
  },
  "B07F4KMBHL": {
   "asin": "B07F4KMBHL",
