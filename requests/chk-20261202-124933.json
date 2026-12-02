@@ -1,0 +1,38 @@
+{
+ "ok": false,
+ "requestId": "chk-20261202-124933",
+ "finishedAt": "2026-12-02T12:53:56Z",
+ "checked": 3,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "ma6as_hustle-bear-the-beams-gray-945b",
+   "key": "depop:ma6as_hustle-bear-the-beams-gray-945b",
+   "url": "https://www.depop.com/products/ma6as_hustle-bear-the-beams-gray-945b/",
+   "checkedAt": "2026-12-02T12:52:50Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "modern_c-vintage-cyber-y2k-womens-christian-bffd",
+   "key": "depop:modern_c-vintage-cyber-y2k-womens-christian-bffd",
+   "url": "https://www.depop.com/products/modern_c-vintage-cyber-y2k-womens-christian-bffd/",
+   "checkedAt": "2026-12-02T12:53:15Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "seb_sellif-white-real-madrid-jersey-with-c949",
+   "key": "depop:seb_sellif-white-real-madrid-jersey-with-c949",
+   "url": "https://www.depop.com/products/seb_sellif-white-real-madrid-jersey-with-c949/",
+   "checkedAt": "2026-12-02T12:53:35Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
