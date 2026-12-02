@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261202-113018",
- "finishedAt": "2026-12-02T11:31:38Z",
+ "requestId": "chk-20261202-113151",
+ "finishedAt": "2026-12-02T11:32:42Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "danteahim14-needles-black-t-shirt-with-green-808d",
-   "key": "depop:danteahim14-needles-black-t-shirt-with-green-808d",
-   "url": "https://www.depop.com/products/danteahim14-needles-black-t-shirt-with-green-808d/",
-   "checkedAt": "2026-12-02T11:31:16Z",
+   "slug": "by_bxitneytf-aritzia-babaton-black-dress-in-4d2b",
+   "key": "depop:by_bxitneytf-aritzia-babaton-black-dress-in-4d2b",
+   "url": "https://www.depop.com/products/by_bxitneytf-aritzia-babaton-black-dress-in-4d2b/",
+   "checkedAt": "2026-12-02T11:32:21Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
