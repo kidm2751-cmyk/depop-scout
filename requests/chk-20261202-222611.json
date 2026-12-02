@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261202-222611",
+ "finishedAt": "2026-12-02T22:27:39Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "theresafin1-vintage-y2k-burton-snowboard-womens-304b",
+   "key": "depop:theresafin1-vintage-y2k-burton-snowboard-womens-304b",
+   "url": "https://www.depop.com/products/theresafin1-vintage-y2k-burton-snowboard-womens-304b/",
+   "checkedAt": "2026-12-02T22:27:13Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
