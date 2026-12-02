@@ -1,18 +1,33 @@
 {
- "ok": false,
- "requestId": "chk-20261202-152916",
- "finishedAt": "2026-12-02T15:30:05Z",
+ "ok": true,
+ "requestId": "chk-20261202-153047",
+ "finishedAt": "2026-12-02T15:31:54Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "cocomnaps-apple-bottom-jeans-size-56-6a8e",
-   "key": "depop:cocomnaps-apple-bottom-jeans-size-56-6a8e",
-   "url": "https://www.depop.com/products/cocomnaps-apple-bottom-jeans-size-56-6a8e/",
-   "checkedAt": "2026-12-02T15:29:44Z",
-   "ok": false,
-   "status": "not_found",
-   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+   "slug": "behrthrift-vintage-todd-black-bomber-snap-34b9",
+   "key": "depop:behrthrift-vintage-todd-black-bomber-snap-34b9",
+   "url": "https://www.depop.com/products/behrthrift-vintage-todd-black-bomber-snap-34b9/",
+   "checkedAt": "2026-12-02T15:31:20Z",
+   "ok": true,
+   "status": "ok",
+   "sold": false,
+   "inStock": true,
+   "title": "Vintage Todd black bomber snap up jacket \nMen\u2019s size...",
+   "brand": "Todd Snyder",
+   "price": 25.0,
+   "shipping": 8.0,
+   "shippingKnown": false,
+   "buyerFee": 2.25,
+   "tax": 2.66,
+   "totalCost": 37.91,
+   "size": "32\\",
+   "condition": "Used",
+   "seller": "benrthrift",
+   "photo": "https://media-photos.depop.com/r1/442916861/5191580843_f642d1b9757a421983ca92ed945b08a4/P0.jpg",
+   "max": 31.84,
+   "verdict": "TOO HIGH: 37.91 total is over your max 31.84"
   }
  ]
 }
