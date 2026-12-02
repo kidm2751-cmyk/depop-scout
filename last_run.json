@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261202-021421",
- "finishedAt": "2026-12-02T02:15:19Z",
+ "requestId": "chk-20261202-021533",
+ "finishedAt": "2026-12-02T02:16:28Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "fem7elling-vintage-y2k-bench-barbour-style-2e16",
-   "key": "depop:fem7elling-vintage-y2k-bench-barbour-style-2e16",
-   "url": "https://www.depop.com/products/fem7elling-vintage-y2k-bench-barbour-style-2e16/",
-   "checkedAt": "2026-12-02T02:14:56Z",
+   "slug": "karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
+   "key": "depop:karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
+   "url": "https://www.depop.com/products/karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f/",
+   "checkedAt": "2026-12-02T02:16:06Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
