@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261202-153731",
+ "finishedAt": "2026-12-02T15:39:22Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "by_bxitneytf-aritzia-babaton-black-dress-in-4d2b",
+   "key": "depop:by_bxitneytf-aritzia-babaton-black-dress-in-4d2b",
+   "url": "https://www.depop.com/products/by_bxitneytf-aritzia-babaton-black-dress-in-4d2b/",
+   "checkedAt": "2026-12-02T15:38:56Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
