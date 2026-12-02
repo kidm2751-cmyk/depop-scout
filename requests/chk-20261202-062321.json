@@ -1,0 +1,78 @@
+{
+ "ok": false,
+ "requestId": "chk-20261202-062321",
+ "finishedAt": "2026-12-02T06:29:46Z",
+ "checked": 7,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "jamesy_roy06-black-white-margaritaville-jimmy-59eb",
+   "key": "depop:jamesy_roy06-black-white-margaritaville-jimmy-59eb",
+   "url": "https://www.depop.com/products/jamesy_roy06-black-white-margaritaville-jimmy-59eb/",
+   "checkedAt": "2026-12-02T06:27:28Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "paigearuz-travis-mathew-pink-tank-top-c89a",
+   "key": "depop:paigearuz-travis-mathew-pink-tank-top-c89a",
+   "url": "https://www.depop.com/products/paigearuz-travis-mathew-pink-tank-top-c89a/",
+   "checkedAt": "2026-12-02T06:27:53Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "chrisdgalsss-nfl-detroit-lions-blue-jersey-7885",
+   "key": "depop:chrisdgalsss-nfl-detroit-lions-blue-jersey-7885",
+   "url": "https://www.depop.com/products/chrisdgalsss-nfl-detroit-lions-blue-jersey-7885/",
+   "checkedAt": "2026-12-02T06:28:14Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "danteahim14-needles-black-t-shirt-with-green-808d",
+   "key": "depop:danteahim14-needles-black-t-shirt-with-green-808d",
+   "url": "https://www.depop.com/products/danteahim14-needles-black-t-shirt-with-green-808d/",
+   "checkedAt": "2026-12-02T06:28:34Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6",
+   "key": "depop:jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6",
+   "url": "https://www.depop.com/products/jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6/",
+   "checkedAt": "2026-12-02T06:28:52Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "avriepeck-salomon-orange-puffer-jacket-size-2f1d",
+   "key": "depop:avriepeck-salomon-orange-puffer-jacket-size-2f1d",
+   "url": "https://www.depop.com/products/avriepeck-salomon-orange-puffer-jacket-size-2f1d/",
+   "checkedAt": "2026-12-02T06:29:10Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "coolgugl600-christian-audigier-navy-blue-zip-42d6",
+   "key": "depop:coolgugl600-christian-audigier-navy-blue-zip-42d6",
+   "url": "https://www.depop.com/products/coolgugl600-christian-audigier-navy-blue-zip-42d6/",
+   "checkedAt": "2026-12-02T06:29:28Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
