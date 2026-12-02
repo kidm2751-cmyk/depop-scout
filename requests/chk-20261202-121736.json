@@ -1,0 +1,68 @@
+{
+ "ok": false,
+ "requestId": "chk-20261202-121736",
+ "finishedAt": "2026-12-02T12:20:05Z",
+ "checked": 6,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "behrthrift-vintage-todd-black-bomber-snap-34b9",
+   "key": "depop:behrthrift-vintage-todd-black-bomber-snap-34b9",
+   "url": "https://www.depop.com/products/behrthrift-vintage-todd-black-bomber-snap-34b9/",
+   "checkedAt": "2026-12-02T12:18:09Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "danteahim14-needles-black-t-shirt-with-green-808d",
+   "key": "depop:danteahim14-needles-black-t-shirt-with-green-808d",
+   "url": "https://www.depop.com/products/danteahim14-needles-black-t-shirt-with-green-808d/",
+   "checkedAt": "2026-12-02T12:18:31Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "by_bxitneytf-aritzia-babaton-black-dress-in-4d2b",
+   "key": "depop:by_bxitneytf-aritzia-babaton-black-dress-in-4d2b",
+   "url": "https://www.depop.com/products/by_bxitneytf-aritzia-babaton-black-dress-in-4d2b/",
+   "checkedAt": "2026-12-02T12:18:51Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6",
+   "key": "depop:jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6",
+   "url": "https://www.depop.com/products/jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6/",
+   "checkedAt": "2026-12-02T12:19:10Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "avriepeck-salomon-orange-puffer-jacket-size-2f1d",
+   "key": "depop:avriepeck-salomon-orange-puffer-jacket-size-2f1d",
+   "url": "https://www.depop.com/products/avriepeck-salomon-orange-puffer-jacket-size-2f1d/",
+   "checkedAt": "2026-12-02T12:19:29Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "coolgugl600-christian-audigier-navy-blue-zip-42d6",
+   "key": "depop:coolgugl600-christian-audigier-navy-blue-zip-42d6",
+   "url": "https://www.depop.com/products/coolgugl600-christian-audigier-navy-blue-zip-42d6/",
+   "checkedAt": "2026-12-02T12:19:47Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
