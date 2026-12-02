@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261202-113519",
- "finishedAt": "2026-12-02T11:36:42Z",
+ "requestId": "chk-20261202-113648",
+ "finishedAt": "2026-12-02T11:37:42Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "avriepeck-salomon-orange-puffer-jacket-size-2f1d",
-   "key": "depop:avriepeck-salomon-orange-puffer-jacket-size-2f1d",
-   "url": "https://www.depop.com/products/avriepeck-salomon-orange-puffer-jacket-size-2f1d/",
-   "checkedAt": "2026-12-02T11:36:18Z",
+   "slug": "coolgugl600-christian-audigier-navy-blue-zip-42d6",
+   "key": "depop:coolgugl600-christian-audigier-navy-blue-zip-42d6",
+   "url": "https://www.depop.com/products/coolgugl600-christian-audigier-navy-blue-zip-42d6/",
+   "checkedAt": "2026-12-02T11:37:19Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
