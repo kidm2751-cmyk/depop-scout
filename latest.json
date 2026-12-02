@@ -841,7 +841,7 @@
   "asin": "B077Z2QCS5",
   "boughtPastMonth": 4000,
   "brand": "Everlasting Comfort",
-  "checkedAt": "2026-12-02T03:11:46Z",
+  "checkedAt": "2026-12-02T03:26:34Z",
   "coupon": null,
   "deal": null,
   "inStock": true,
@@ -849,7 +849,7 @@
   "listPrice": 99.99,
   "listPriceKind": "list",
   "lowestIn30Days": false,
-  "max": 45.0,
+  "max": 42.5,
   "ok": true,
   "pctOff": 16.0,
   "photo": "https://m.media-amazon.com/images/I/61z8PXLhPFL._AC_SL1500_.jpg",
@@ -863,7 +863,7 @@
   "status": "ok",
   "title": "Everlasting Comfort 6L Large Humidifier for Bedroom, 28 dB Cool Mist",
   "url": "https://www.amazon.com/dp/B077Z2QCS5",
-  "verdict": "TOO HIGH: 83.99 is over your max 45.00"
+  "verdict": "TOO HIGH: 83.99 is over your max 42.50"
  },
  "B07995B8L1": {
   "asin": "B07995B8L1",
