@@ -5628,11 +5628,11 @@
  "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e": {
   "brand": "Disney",
   "buyerFee": 1.5,
-  "checkedAt": "2026-12-02T15:03:48Z",
+  "checkedAt": "2026-12-02T17:20:00Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e",
-  "max": 19.61,
+  "max": 60.0,
   "ok": true,
   "photo": "https://media-photos.depop.com/r1/49197257/5091261965_edd45e3e35f448f0a758edb24760ec48/P0.jpg",
   "platform": "depop",
@@ -5648,7 +5648,7 @@
   "title": "vintage disney goofy hoodie \n\n\ngood condition...",
   "totalCost": 20.61,
   "url": "https://www.depop.com/products/1z_sells-vintage-disney-goofy-hoodie-good-707e/",
-  "verdict": "TOO HIGH: 20.61 total is over your max 19.61"
+  "verdict": "OK: 20.61 total is at or under your max 60.00"
  },
  "depop:3rdeyethrifts_-vintage-undercover-wear-teal-slip": {
   "brand": "Undercover",
@@ -5778,7 +5778,7 @@
  "depop:armanclotheo-antigua-san-diego-padres-sd-10b4": {
   "brand": "Antigua Apparel",
   "buyerFee": 1.4,
-  "checkedAt": "2026-12-02T14:18:58Z",
+  "checkedAt": "2026-12-02T17:18:42Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:armanclotheo-antigua-san-diego-padres-sd-10b4",
@@ -6002,8 +6002,8 @@
  },
  "depop:cocomnaps-apple-bottom-jeans-size-56-6a8e": {
   "brand": "Apple Bottoms",
-  "buyerFee": 1.82,
-  "checkedAt": "2026-12-02T12:45:22Z",
+  "buyerFee": 1.75,
+  "checkedAt": "2026-12-02T17:18:40Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:cocomnaps-apple-bottom-jeans-size-56-6a8e",
@@ -6011,7 +6011,7 @@
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/325677675/3858649030_ac84375ec0124b2db4f0698cefce9c61/P0.jpg",
   "platform": "depop",
-  "price": 16.45,
+  "price": 15.0,
   "seller": "coco_naps",
   "shipping": 8.0,
   "shippingKnown": false,
@@ -6019,11 +6019,11 @@
   "slug": "cocomnaps-apple-bottom-jeans-size-56-6a8e",
   "sold": false,
   "status": "ok",
-  "tax": 1.78,
+  "tax": 1.63,
   "title": "Apple bottom jeans size 5/6 kids early 00\u2019 Pink...",
-  "totalCost": 28.05,
+  "totalCost": 26.38,
   "url": "https://www.depop.com/products/cocomnaps-apple-bottom-jeans-size-56-6a8e/",
-  "verdict": "OK: 28.05 total is at or under your max 60.00"
+  "verdict": "OK: 26.38 total is at or under your max 60.00"
  },
  "depop:coolgugl600-christian-audigier-navy-blue-zip-42d6": {
   "brand": "Christian Audigier",
@@ -7251,11 +7251,11 @@
  "depop:orbitalplus3time-brown-cable-knit-quarter-zip-ba9a": {
   "brand": "Karl Kani",
   "buyerFee": 1.48,
-  "checkedAt": "2026-12-02T14:58:38Z",
+  "checkedAt": "2026-12-02T17:19:07Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:orbitalplus3time-brown-cable-knit-quarter-zip-ba9a",
-  "max": 12.67,
+  "max": 60.0,
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/39366079/4913363468_dd4ca25725b443ffa41a106b21fd689c/P0.jpg",
   "platform": "depop",
@@ -7271,7 +7271,7 @@
   "title": "Brown cable knit quarter zip sweater in a L...",
   "totalCost": 20.05,
   "url": "https://www.depop.com/products/orbitalplus3time-brown-cable-knit-quarter-zip-ba9a/",
-  "verdict": "TOO HIGH: 20.05 total is over your max 12.67"
+  "verdict": "OK: 20.05 total is at or under your max 60.00"
  },
  "depop:paigearuz-travis-mathew-pink-tank-top-c89a": {
   "brand": "TravisMathew",
@@ -7601,11 +7601,11 @@
  "depop:theresafin1-vintage-y2k-burton-snowboard-womens-304b": {
   "brand": "Burton",
   "buyerFee": 1.85,
-  "checkedAt": "2026-12-02T13:48:13Z",
+  "checkedAt": "2026-12-02T17:19:38Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:theresafin1-vintage-y2k-burton-snowboard-womens-304b",
-  "max": 26.8,
+  "max": 60.0,
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/238955037/4965281159_10120a1e80554d968f850b74fae9d11b/P0.jpg",
   "platform": "depop",
@@ -7613,7 +7613,7 @@
   "seller": "theresafind",
   "shipping": 6.0,
   "shippingKnown": false,
-  "size": "12-18 months",
+  "size": "M",
   "slug": "theresafin1-vintage-y2k-burton-snowboard-womens-304b",
   "sold": false,
   "status": "ok",
@@ -7621,7 +7621,7 @@
   "title": "Vintage Y2K Burton Snowboard Women's White Graphic...",
   "totalCost": 26.69,
   "url": "https://www.depop.com/products/theresafin1-vintage-y2k-burton-snowboard-womens-304b/",
-  "verdict": "OK: 26.69 total is at or under your max 26.80"
+  "verdict": "OK: 26.69 total is at or under your max 60.00"
  },
  "depop:timthriftso1-outdoor-research-gorp-core-fleece-7c25": {
   "brand": "Outdoor Research",
