@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261202-074527",
- "finishedAt": "2026-12-02T07:46:23Z",
+ "requestId": "chk-20261202-074638",
+ "finishedAt": "2026-12-02T07:47:50Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "by_bxitneytf-aritzia-babaton-black-dress-in-4d2b",
-   "key": "depop:by_bxitneytf-aritzia-babaton-black-dress-in-4d2b",
-   "url": "https://www.depop.com/products/by_bxitneytf-aritzia-babaton-black-dress-in-4d2b/",
-   "checkedAt": "2026-12-02T07:46:01Z",
+   "slug": "verungyte70-alo-yoga-black-airbrush-goddess-f120",
+   "key": "depop:verungyte70-alo-yoga-black-airbrush-goddess-f120",
+   "url": "https://www.depop.com/products/verungyte70-alo-yoga-black-airbrush-goddess-f120/",
+   "checkedAt": "2026-12-02T07:47:25Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
