@@ -5778,7 +5778,7 @@
  "depop:armanclotheo-antigua-san-diego-padres-sd-10b4": {
   "brand": "Antigua Apparel",
   "buyerFee": 1.4,
-  "checkedAt": "2026-12-02T11:46:23Z",
+  "checkedAt": "2026-12-02T14:18:58Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:armanclotheo-antigua-san-diego-padres-sd-10b4",
@@ -6103,7 +6103,7 @@
  "depop:daenaclo2et-house-of-cb-blue-sequin-5193": {
   "brand": "House of CB",
   "buyerFee": 1.4,
-  "checkedAt": "2026-12-02T11:44:52Z",
+  "checkedAt": "2026-12-02T14:19:35Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:daenaclo2et-house-of-cb-blue-sequin-5193",
@@ -6503,7 +6503,7 @@
  "depop:jadedcatt92j-agolde-light-wash-denim-jeans-8f6b": {
   "brand": "AGOLDE",
   "buyerFee": 1.4,
-  "checkedAt": "2026-12-02T11:45:44Z",
+  "checkedAt": "2026-12-02T14:19:30Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:jadedcatt92j-agolde-light-wash-denim-jeans-8f6b",
@@ -6528,7 +6528,7 @@
  "depop:jamesy_roy06-black-white-margaritaville-jimmy-59eb": {
   "brand": "Other",
   "buyerFee": 1.26,
-  "checkedAt": "2026-12-02T11:46:03Z",
+  "checkedAt": "2026-12-02T14:19:32Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:jamesy_roy06-black-white-margaritaville-jimmy-59eb",
@@ -7426,7 +7426,7 @@
  "depop:shawndeanhillu-cleveland-cavaliers-red-black-ba46": {
   "brand": "NBA",
   "buyerFee": 1.5,
-  "checkedAt": "2026-12-02T11:45:21Z",
+  "checkedAt": "2026-12-02T14:19:37Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:shawndeanhillu-cleveland-cavaliers-red-black-ba46",
@@ -7675,8 +7675,8 @@
  },
  "depop:tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8": {
   "brand": "FootJoy",
-  "buyerFee": 1.56,
-  "checkedAt": "2026-12-02T11:52:50Z",
+  "buyerFee": 1.5,
+  "checkedAt": "2026-12-02T14:19:40Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8",
@@ -7684,7 +7684,7 @@
   "ok": true,
   "photo": "https://media-photos.depop.com/r1/35285684/4907689999_77355ca6925443638f8dc4efefa4853f/P0.jpg",
   "platform": "depop",
-  "price": 11.2,
+  "price": 10.0,
   "seller": "thekikidee",
   "shipping": 8.0,
   "shippingKnown": false,
@@ -7692,11 +7692,11 @@
   "slug": "tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8",
   "sold": false,
   "status": "ok",
-  "tax": 1.24,
+  "tax": 1.12,
   "title": "Footjoy Vintage navy blue sweatshirt with white and...",
-  "totalCost": 22.0,
+  "totalCost": 20.62,
   "url": "https://www.depop.com/products/tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8/",
-  "verdict": "OK: 22.00 total is at or under your max 60.00"
+  "verdict": "OK: 20.62 total is at or under your max 60.00"
  },
  "depop:uiroin98-new-balance-2002r-black-sneakers-18f5": {
   "brand": "New Balance",
