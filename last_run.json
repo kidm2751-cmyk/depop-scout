@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261202-153221",
- "finishedAt": "2026-12-02T15:33:11Z",
+ "requestId": "chk-20261202-153341",
+ "finishedAt": "2026-12-02T15:34:34Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "danteahim14-needles-black-t-shirt-with-green-808d",
-   "key": "depop:danteahim14-needles-black-t-shirt-with-green-808d",
-   "url": "https://www.depop.com/products/danteahim14-needles-black-t-shirt-with-green-808d/",
-   "checkedAt": "2026-12-02T15:32:48Z",
+   "slug": "kasymeborjas14-ksubi-blue-denim-mini-skirt-162c",
+   "key": "depop:kasymeborjas14-ksubi-blue-denim-mini-skirt-162c",
+   "url": "https://www.depop.com/products/kasymeborjas14-ksubi-blue-denim-mini-skirt-162c/",
+   "checkedAt": "2026-12-02T15:34:11Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
