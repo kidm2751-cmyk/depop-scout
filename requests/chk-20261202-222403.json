@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261202-222403",
+ "finishedAt": "2026-12-02T22:24:51Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "orbitalplus3time-brown-cable-knit-quarter-zip-ba9a",
+   "key": "depop:orbitalplus3time-brown-cable-knit-quarter-zip-ba9a",
+   "url": "https://www.depop.com/products/orbitalplus3time-brown-cable-knit-quarter-zip-ba9a/",
+   "checkedAt": "2026-12-02T22:24:29Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
