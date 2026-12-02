@@ -1,15 +1,55 @@
 {
  "ok": false,
- "requestId": "chk-20261202-014308",
- "finishedAt": "2026-12-02T01:44:04Z",
- "checked": 1,
+ "requestId": "chk-20261202-014844",
+ "finishedAt": "2026-12-02T01:50:51Z",
+ "checked": 5,
  "items": [
   {
    "platform": "depop",
-   "slug": "canpbd137-ag-adriano-goldschmied-navy-denim-1f06",
-   "key": "depop:canpbd137-ag-adriano-goldschmied-navy-denim-1f06",
-   "url": "https://www.depop.com/products/canpbd137-ag-adriano-goldschmied-navy-denim-1f06/",
-   "checkedAt": "2026-12-02T01:43:41Z",
+   "slug": "fem7elling-vintage-y2k-bench-barbour-style-2e16",
+   "key": "depop:fem7elling-vintage-y2k-bench-barbour-style-2e16",
+   "url": "https://www.depop.com/products/fem7elling-vintage-y2k-bench-barbour-style-2e16/",
+   "checkedAt": "2026-12-02T01:49:12Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "ishi_bei-navy-gray-starter-michigan-e3a7",
+   "key": "depop:ishi_bei-navy-gray-starter-michigan-e3a7",
+   "url": "https://www.depop.com/products/ishi_bei-navy-gray-starter-michigan-e3a7/",
+   "checkedAt": "2026-12-02T01:49:34Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
+   "key": "depop:karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
+   "url": "https://www.depop.com/products/karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f/",
+   "checkedAt": "2026-12-02T01:49:55Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "dinguo627-kith-classics-gray-workout-hoodie-a162",
+   "key": "depop:dinguo627-kith-classics-gray-workout-hoodie-a162",
+   "url": "https://www.depop.com/products/dinguo627-kith-classics-gray-workout-hoodie-a162/",
+   "checkedAt": "2026-12-02T01:50:15Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "danteahim14-needles-black-t-shirt-with-green-808d",
+   "key": "depop:danteahim14-needles-black-t-shirt-with-green-808d",
+   "url": "https://www.depop.com/products/danteahim14-needles-black-t-shirt-with-green-808d/",
+   "checkedAt": "2026-12-02T01:50:33Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
