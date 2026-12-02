@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261202-221637",
- "finishedAt": "2026-12-02T22:17:37Z",
+ "requestId": "chk-20261202-221741",
+ "finishedAt": "2026-12-02T22:18:59Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "seb_sellif-white-real-madrid-jersey-with-c949",
-   "key": "depop:seb_sellif-white-real-madrid-jersey-with-c949",
-   "url": "https://www.depop.com/products/seb_sellif-white-real-madrid-jersey-with-c949/",
-   "checkedAt": "2026-12-02T22:17:14Z",
+   "slug": "jamesy_roy06-black-white-margaritaville-jimmy-59eb",
+   "key": "depop:jamesy_roy06-black-white-margaritaville-jimmy-59eb",
+   "url": "https://www.depop.com/products/jamesy_roy06-black-white-margaritaville-jimmy-59eb/",
+   "checkedAt": "2026-12-02T22:18:33Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
