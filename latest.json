@@ -5013,7 +5013,7 @@
   "asin": "B0G2D1R15Q",
   "boughtPastMonth": 10000,
   "brand": "Ring",
-  "checkedAt": "2026-12-02T03:17:32Z",
+  "checkedAt": "2026-12-02T03:27:18Z",
   "coupon": null,
   "deal": null,
   "inStock": true,
@@ -5021,7 +5021,7 @@
   "listPrice": null,
   "listPriceKind": null,
   "lowestIn30Days": false,
-  "max": 45.0,
+  "max": 39.99,
   "ok": true,
   "pctOff": 0.0,
   "photo": "https://m.media-amazon.com/images/I/71RqdVcRgDL._SL1500_.jpg",
@@ -5035,7 +5035,7 @@
   "status": "ok",
   "title": "Ring Battery Doorbell 2K (newest model), Matte Mocha",
   "url": "https://www.amazon.com/dp/B0G2D1R15Q",
-  "verdict": "TOO HIGH: 99.99 is over your max 45.00"
+  "verdict": "TOO HIGH: 99.99 is over your max 39.99"
  },
  "B0G2T477MC": {
   "asin": "B0G2T477MC",
