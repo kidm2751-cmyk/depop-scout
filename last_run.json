@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261202-223004",
- "finishedAt": "2026-12-02T22:31:01Z",
+ "requestId": "chk-20261202-224330",
+ "finishedAt": "2026-12-02T22:44:28Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
-   "key": "depop:jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
-   "url": "https://www.depop.com/products/jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7/",
-   "checkedAt": "2026-12-02T22:30:39Z",
+   "slug": "fem7elling-vintage-y2k-bench-barbour-style-2e16",
+   "key": "depop:fem7elling-vintage-y2k-bench-barbour-style-2e16",
+   "url": "https://www.depop.com/products/fem7elling-vintage-y2k-bench-barbour-style-2e16/",
+   "checkedAt": "2026-12-02T22:44:05Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
