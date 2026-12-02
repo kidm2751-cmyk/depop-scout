@@ -3249,7 +3249,7 @@
   "asin": "B0CWZXTKQB",
   "boughtPastMonth": 1000,
   "brand": "MoKo",
-  "checkedAt": "2026-12-02T03:15:03Z",
+  "checkedAt": "2026-12-02T03:29:46Z",
   "coupon": null,
   "deal": null,
   "inStock": true,
@@ -3257,7 +3257,7 @@
   "listPrice": null,
   "listPriceKind": null,
   "lowestIn30Days": false,
-  "max": 45.0,
+  "max": 13.0,
   "ok": true,
   "pctOff": 0.0,
   "photo": "https://m.media-amazon.com/images/I/71K5SnZ1nUL._AC_SL1500_.jpg",
@@ -3271,7 +3271,7 @@
   "status": "ok",
   "title": "Moko Case for 7\"/6.8\" Kindle Paperwhite 2026/2024/2021 & Kindle Colorsoft",
   "url": "https://www.amazon.com/dp/B0CWZXTKQB",
-  "verdict": "OK: 14.95 is at or under your max 45.00"
+  "verdict": "TOO HIGH: 14.95 is over your max 13.00"
  },
  "B0CYJBB2JQ": {
   "asin": "B0CYJBB2JQ",

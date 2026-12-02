@@ -1,20 +1,20 @@
 {
  "ok": true,
- "requestId": "chk-20261202-032821",
- "finishedAt": "2026-12-02T03:28:56Z",
+ "requestId": "chk-20261202-032910",
+ "finishedAt": "2026-12-02T03:29:46Z",
  "checked": 1,
  "items": [
   {
    "platform": "amazon",
-   "asin": "B07DHBCRLH",
-   "key": "B07DHBCRLH",
-   "url": "https://www.amazon.com/dp/B07DHBCRLH",
-   "checkedAt": "2026-12-02T03:28:56Z",
+   "asin": "B0CWZXTKQB",
+   "key": "B0CWZXTKQB",
+   "url": "https://www.amazon.com/dp/B0CWZXTKQB",
+   "checkedAt": "2026-12-02T03:29:46Z",
    "ok": true,
    "status": "ok",
-   "title": "LEGO Star Wars: BB-9E Keyring 2019",
-   "brand": "",
-   "price": 22.77,
+   "title": "Moko Case for 7\"/6.8\" Kindle Paperwhite 2026/2024/2021 & Kindle Colorsoft",
+   "brand": "MoKo",
+   "price": 14.95,
    "priceAfterCoupon": null,
    "coupon": null,
    "listPrice": null,
@@ -23,14 +23,14 @@
    "lowestIn30Days": false,
    "deal": null,
    "inStock": true,
-   "seller": "Amazing Deals (We record SN)",
+   "seller": "Amoi Channel Amoi Channel Sold by Amoi Channel",
    "soldByAmazon": false,
-   "boughtPastMonth": null,
-   "rating": 4.3,
+   "boughtPastMonth": 1000,
+   "rating": 4.6,
    "reviews": null,
-   "photo": "https://m.media-amazon.com/images/I/41lOpQ1wONL._AC_SL1024_.jpg",
-   "max": 7.46,
-   "verdict": "TOO HIGH: 22.77 is over your max 7.46"
+   "photo": "https://m.media-amazon.com/images/I/71K5SnZ1nUL._AC_SL1500_.jpg",
+   "max": 13.0,
+   "verdict": "TOO HIGH: 14.95 is over your max 13.00"
   }
  ]
 }
