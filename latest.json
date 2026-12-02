@@ -6453,7 +6453,7 @@
  "depop:ishi_bei-navy-gray-starter-michigan-e3a7": {
   "brand": "Starter",
   "buyerFee": 1.7,
-  "checkedAt": "2026-12-02T12:47:57Z",
+  "checkedAt": "2026-12-02T15:54:46Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:ishi_bei-navy-gray-starter-michigan-e3a7",
@@ -6478,7 +6478,7 @@
  "depop:jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7": {
   "brand": "Burton",
   "buyerFee": 2.0,
-  "checkedAt": "2026-12-02T12:16:29Z",
+  "checkedAt": "2026-12-02T15:55:06Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
@@ -6801,7 +6801,7 @@
  "depop:karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f": {
   "brand": "Nanamica",
   "buyerFee": 2.45,
-  "checkedAt": "2026-12-02T12:48:18Z",
+  "checkedAt": "2026-12-02T15:54:03Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
@@ -6876,7 +6876,7 @@
  "depop:lamodamarket-grey-beavis-and-butthead-crewneck-1de9": {
   "brand": "Urban Outfitters",
   "buyerFee": 1.7,
-  "checkedAt": "2026-12-02T12:49:02Z",
+  "checkedAt": "2026-12-02T15:54:26Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:lamodamarket-grey-beavis-and-butthead-crewneck-1de9",
@@ -6951,11 +6951,11 @@
  "depop:ma6as_hustle-bear-the-beams-gray-945b": {
   "brand": "Shoe the Bear",
   "buyerFee": 1.4,
-  "checkedAt": "2026-12-02T13:45:41Z",
+  "checkedAt": "2026-12-02T15:53:31Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:ma6as_hustle-bear-the-beams-gray-945b",
-  "max": 15.09,
+  "max": 60.0,
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/209661158/5074356416_25dc895362de45c7ae79cf94b8b1b0b4/P0.jpg",
   "platform": "depop",
@@ -6971,7 +6971,7 @@
   "title": "Bear the Beams gray &amp; blue abstract wavy line...",
   "totalCost": 16.32,
   "url": "https://www.depop.com/products/ma6as_hustle-bear-the-beams-gray-945b/",
-  "verdict": "TOO HIGH: 16.32 total is over your max 15.09"
+  "verdict": "OK: 16.32 total is at or under your max 60.00"
  },
  "depop:makjylalevins-healing-hands-hh360-noah-cargo-e1a6": {
   "brand": "Healing Hands",
