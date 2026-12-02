@@ -2913,7 +2913,7 @@
   "asin": "B0CC86TQV7",
   "boughtPastMonth": 8000,
   "brand": "BAGSMART",
-  "checkedAt": "2026-12-02T03:14:49Z",
+  "checkedAt": "2026-12-02T03:30:42Z",
   "coupon": null,
   "deal": null,
   "inStock": true,
@@ -2921,7 +2921,7 @@
   "listPrice": 16.99,
   "listPriceKind": "list",
   "lowestIn30Days": false,
-  "max": 45.0,
+  "max": 9.99,
   "ok": true,
   "pctOff": 23.5,
   "photo": "https://m.media-amazon.com/images/I/61V62f+QYjL._AC_SL1500_.jpg",
@@ -2935,7 +2935,7 @@
   "status": "ok",
   "title": "BAGSMART Makeup Bag Travel Toiletry Bag, Wide-open Zipper Pouch, Pink",
   "url": "https://www.amazon.com/dp/B0CC86TQV7",
-  "verdict": "OK: 12.99 is at or under your max 45.00"
+  "verdict": "TOO HIGH: 12.99 is over your max 9.99"
  },
  "B0CCTNWYDH": {
   "asin": "B0CCTNWYDH",
