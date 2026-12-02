@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261202-112332",
+ "finishedAt": "2026-12-02T11:25:13Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "behrthrift-vintage-todd-black-bomber-snap-34b9",
+   "key": "depop:behrthrift-vintage-todd-black-bomber-snap-34b9",
+   "url": "https://www.depop.com/products/behrthrift-vintage-todd-black-bomber-snap-34b9/",
+   "checkedAt": "2026-12-02T11:24:50Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
