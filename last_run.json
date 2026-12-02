@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261202-111757",
- "finishedAt": "2026-12-02T11:18:54Z",
+ "requestId": "chk-20261202-111908",
+ "finishedAt": "2026-12-02T11:20:01Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "armanclotheo-antigua-san-diego-padres-sd-10b4",
-   "key": "depop:armanclotheo-antigua-san-diego-padres-sd-10b4",
-   "url": "https://www.depop.com/products/armanclotheo-antigua-san-diego-padres-sd-10b4/",
-   "checkedAt": "2026-12-02T11:18:32Z",
+   "slug": "orbitalplus3time-brown-cable-knit-quarter-zip-ba9a",
+   "key": "depop:orbitalplus3time-brown-cable-knit-quarter-zip-ba9a",
+   "url": "https://www.depop.com/products/orbitalplus3time-brown-cable-knit-quarter-zip-ba9a/",
+   "checkedAt": "2026-12-02T11:19:40Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
