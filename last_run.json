@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261202-112909",
- "finishedAt": "2026-12-02T11:30:13Z",
+ "requestId": "chk-20261202-113018",
+ "finishedAt": "2026-12-02T11:31:38Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "chrisdgalsss-nfl-detroit-lions-blue-jersey-7885",
-   "key": "depop:chrisdgalsss-nfl-detroit-lions-blue-jersey-7885",
-   "url": "https://www.depop.com/products/chrisdgalsss-nfl-detroit-lions-blue-jersey-7885/",
-   "checkedAt": "2026-12-02T11:29:50Z",
+   "slug": "danteahim14-needles-black-t-shirt-with-green-808d",
+   "key": "depop:danteahim14-needles-black-t-shirt-with-green-808d",
+   "url": "https://www.depop.com/products/danteahim14-needles-black-t-shirt-with-green-808d/",
+   "checkedAt": "2026-12-02T11:31:16Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
