@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261202-204549",
- "finishedAt": "2026-12-02T20:49:48Z",
+ "requestId": "chk-20261202-205006",
+ "finishedAt": "2026-12-02T20:52:11Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "coolgugl600-christian-audigier-navy-blue-zip-42d6",
-   "key": "depop:coolgugl600-christian-audigier-navy-blue-zip-42d6",
-   "url": "https://www.depop.com/products/coolgugl600-christian-audigier-navy-blue-zip-42d6/",
-   "checkedAt": "2026-12-02T20:49:26Z",
+   "slug": "danteahim14-needles-black-t-shirt-with-green-808d",
+   "key": "depop:danteahim14-needles-black-t-shirt-with-green-808d",
+   "url": "https://www.depop.com/products/danteahim14-needles-black-t-shirt-with-green-808d/",
+   "checkedAt": "2026-12-02T20:51:47Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
