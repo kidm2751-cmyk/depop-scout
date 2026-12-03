@@ -6428,7 +6428,7 @@
  "depop:isaacstohed-vintage-independent-trucks-tank-top-aa51": {
   "brand": "Other",
   "buyerFee": 1.5,
-  "checkedAt": "2026-12-02T23:07:12Z",
+  "checkedAt": "2026-12-03T01:24:32Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:isaacstohed-vintage-independent-trucks-tank-top-aa51",
@@ -6603,7 +6603,7 @@
  "depop:jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6": {
   "brand": "Rocawear",
   "buyerFee": 1.4,
-  "checkedAt": "2026-12-02T23:07:55Z",
+  "checkedAt": "2026-12-03T01:24:36Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6",
@@ -6826,11 +6826,11 @@
  "depop:kasymeborjas14-ksubi-blue-denim-mini-skirt-162c": {
   "brand": "Ksubi",
   "buyerFee": 1.5,
-  "checkedAt": "2026-12-02T21:57:45Z",
+  "checkedAt": "2026-12-03T01:24:30Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:kasymeborjas14-ksubi-blue-denim-mini-skirt-162c",
-  "max": 13.19,
+  "max": 60.0,
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/214159599/4220057178_c54307d20f0b4e8cba11df05b1dcec4b/P0.jpg",
   "platform": "depop",
@@ -6846,7 +6846,7 @@
   "title": "Ksubi blue denim mini skirt #ksubi #denim",
   "totalCost": 18.62,
   "url": "https://www.depop.com/products/kasymeborjas14-ksubi-blue-denim-mini-skirt-162c/",
-  "verdict": "TOO HIGH: 18.62 total is over your max 13.19"
+  "verdict": "OK: 18.62 total is at or under your max 60.00"
  },
  "depop:krs15paige-pearl-jam-2022-tour-tee-6fdb": {
   "brand": "Bella+Canvas",
@@ -7776,7 +7776,7 @@
  "depop:verungyte70-alo-yoga-black-airbrush-goddess-f120": {
   "brand": "Alo Yoga",
   "buyerFee": 1.75,
-  "checkedAt": "2026-12-02T23:07:34Z",
+  "checkedAt": "2026-12-03T01:24:34Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:verungyte70-alo-yoga-black-airbrush-goddess-f120",
