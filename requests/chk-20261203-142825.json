@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261203-142825",
+ "finishedAt": "2026-12-03T14:29:40Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "jadedcatt92j-agolde-light-wash-denim-jeans-8f6b",
+   "key": "depop:jadedcatt92j-agolde-light-wash-denim-jeans-8f6b",
+   "url": "https://www.depop.com/products/jadedcatt92j-agolde-light-wash-denim-jeans-8f6b/",
+   "checkedAt": "2026-12-03T14:29:17Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
