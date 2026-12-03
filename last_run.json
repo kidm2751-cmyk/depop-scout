@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261203-085449",
- "finishedAt": "2026-12-03T08:55:44Z",
+ "requestId": "chk-20261203-085553",
+ "finishedAt": "2026-12-03T08:57:25Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "jadedcatt92j-agolde-light-wash-denim-jeans-8f6b",
-   "key": "depop:jadedcatt92j-agolde-light-wash-denim-jeans-8f6b",
-   "url": "https://www.depop.com/products/jadedcatt92j-agolde-light-wash-denim-jeans-8f6b/",
-   "checkedAt": "2026-12-03T08:55:22Z",
+   "slug": "jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6",
+   "key": "depop:jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6",
+   "url": "https://www.depop.com/products/jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6/",
+   "checkedAt": "2026-12-03T08:57:00Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
