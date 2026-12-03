@@ -1,18 +1,43 @@
 {
  "ok": false,
- "requestId": "chk-20261203-192450",
- "finishedAt": "2026-12-03T19:25:50Z",
- "checked": 1,
+ "requestId": "chk-20261203-200606",
+ "finishedAt": "2026-12-03T20:15:18Z",
+ "checked": 2,
  "items": [
+  {
+   "platform": "depop",
+   "slug": "verungyte70-alo-yoga-black-airbrush-goddess-f120",
+   "key": "depop:verungyte70-alo-yoga-black-airbrush-goddess-f120",
+   "url": "https://www.depop.com/products/verungyte70-alo-yoga-black-airbrush-goddess-f120/",
+   "checkedAt": "2026-12-03T20:14:23Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
   {
    "platform": "depop",
    "slug": "jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6",
    "key": "depop:jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6",
    "url": "https://www.depop.com/products/jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6/",
-   "checkedAt": "2026-12-03T19:25:29Z",
-   "ok": false,
-   "status": "not_found",
-   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+   "checkedAt": "2026-12-03T20:14:47Z",
+   "ok": true,
+   "status": "ok",
+   "sold": false,
+   "inStock": true,
+   "title": "Rocawear burgundy jacket with gold\n\nsize M\n\n#y2k...",
+   "brand": "Rocawear",
+   "price": 9.1,
+   "shipping": 8.0,
+   "shippingKnown": false,
+   "buyerFee": 1.46,
+   "tax": 1.03,
+   "totalCost": 19.58,
+   "size": "XS",
+   "condition": "Used",
+   "seller": "jikariahariel",
+   "photo": "https://media-photos.depop.com/r1/42868797/5204169932_31b929cbfea14e329adde5d237a500aa/P0.jpg",
+   "max": 60.0,
+   "verdict": "OK: 19.58 total is at or under your max 60.00"
   }
  ]
 }
