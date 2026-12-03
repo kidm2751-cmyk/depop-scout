@@ -5853,7 +5853,7 @@
  "depop:behrthrift-vintage-todd-black-bomber-snap-34b9": {
   "brand": "Todd Snyder",
   "buyerFee": 2.25,
-  "checkedAt": "2026-12-03T15:04:10Z",
+  "checkedAt": "2026-12-03T17:51:22Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:behrthrift-vintage-todd-black-bomber-snap-34b9",
@@ -5902,16 +5902,16 @@
  },
  "depop:by_bxitneytf-aritzia-babaton-black-dress-in-4d2b": {
   "brand": "Aritzia",
-  "buyerFee": 1.93,
-  "checkedAt": "2026-12-03T15:12:16Z",
+  "buyerFee": 1.85,
+  "checkedAt": "2026-12-03T17:51:32Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:by_bxitneytf-aritzia-babaton-black-dress-in-4d2b",
-  "max": 33.28,
+  "max": 60.0,
   "ok": true,
   "photo": "https://media-photos.depop.com/r1/9940669/5160204772_b3b83ee2668c48a2b242d51ae28c52ff/P0.jpg",
   "platform": "depop",
-  "price": 18.55,
+  "price": 17.0,
   "seller": "by_britneytf",
   "shipping": 6.0,
   "shippingKnown": false,
@@ -5919,11 +5919,11 @@
   "slug": "by_bxitneytf-aritzia-babaton-black-dress-in-4d2b",
   "sold": false,
   "status": "ok",
-  "tax": 2.0,
+  "tax": 1.84,
   "title": "Aritzia Babaton black dress in XXS #babaton #aritzia...",
-  "totalCost": 28.47,
+  "totalCost": 26.69,
   "url": "https://www.depop.com/products/by_bxitneytf-aritzia-babaton-black-dress-in-4d2b/",
-  "verdict": "OK: 28.47 total is at or under your max 33.28"
+  "verdict": "OK: 26.69 total is at or under your max 60.00"
  },
  "depop:canpbd137-ag-adriano-goldschmied-navy-denim-1f06": {
   "brand": "AG Jeans",
@@ -5952,8 +5952,8 @@
  },
  "depop:chrisdgalsss-nfl-detroit-lions-blue-jersey-7885": {
   "brand": "NFL",
-  "buyerFee": 1.37,
-  "checkedAt": "2026-12-03T15:10:42Z",
+  "buyerFee": 1.31,
+  "checkedAt": "2026-12-03T17:51:30Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:chrisdgalsss-nfl-detroit-lions-blue-jersey-7885",
@@ -5961,7 +5961,7 @@
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/478270607/4665989801_b7ab4a7268f94dd183688d229f12da47/P0.jpg",
   "platform": "depop",
-  "price": 7.32,
+  "price": 6.3,
   "seller": "chrisdealsss",
   "shipping": 6.0,
   "shippingKnown": false,
@@ -5969,11 +5969,11 @@
   "slug": "chrisdgalsss-nfl-detroit-lions-blue-jersey-7885",
   "sold": false,
   "status": "ok",
-  "tax": 0.85,
+  "tax": 0.74,
   "title": "NFL Detroit Lions blue jersey with white and silver...",
-  "totalCost": 15.53,
+  "totalCost": 14.36,
   "url": "https://www.depop.com/products/chrisdgalsss-nfl-detroit-lions-blue-jersey-7885/",
-  "verdict": "OK: 15.53 total is at or under your max 60.00"
+  "verdict": "OK: 14.36 total is at or under your max 60.00"
  },
  "depop:clos9tneccesities-blue-denim-baggy-relaxed-oversized-e48e": {
   "brand": "Evisu",
@@ -6528,7 +6528,7 @@
  "depop:jamesy_roy06-black-white-margaritaville-jimmy-59eb": {
   "brand": "Other",
   "buyerFee": 1.26,
-  "checkedAt": "2026-12-03T15:01:22Z",
+  "checkedAt": "2026-12-03T17:51:24Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:jamesy_roy06-black-white-margaritaville-jimmy-59eb",
@@ -7276,11 +7276,11 @@
  "depop:paigearuz-travis-mathew-pink-tank-top-c89a": {
   "brand": "TravisMathew",
   "buyerFee": 1.5,
-  "checkedAt": "2026-12-03T13:58:01Z",
+  "checkedAt": "2026-12-03T17:51:27Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:paigearuz-travis-mathew-pink-tank-top-c89a",
-  "max": 13.19,
+  "max": 60.0,
   "ok": true,
   "photo": "https://media-photos.depop.com/r1/24093341/5191532469_378347f3e23543378da24e07984affc7/P0.jpg",
   "platform": "depop",
@@ -7296,7 +7296,7 @@
   "title": "Travis Mathew pink tank top- Size Small #athletic...",
   "totalCost": 18.62,
   "url": "https://www.depop.com/products/paigearuz-travis-mathew-pink-tank-top-c89a/",
-  "verdict": "TOO HIGH: 18.62 total is over your max 13.19"
+  "verdict": "OK: 18.62 total is at or under your max 60.00"
  },
  "depop:phaebe359-polo-ralph-lauren-bear-long-0502": {
   "brand": "Polo Ralph Lauren",
