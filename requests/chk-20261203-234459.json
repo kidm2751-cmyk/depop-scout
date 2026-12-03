@@ -1,0 +1,58 @@
+{
+ "ok": false,
+ "requestId": "chk-20261203-234459",
+ "finishedAt": "2026-12-03T23:48:02Z",
+ "checked": 5,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "fem7elling-vintage-y2k-bench-barbour-style-2e16",
+   "key": "depop:fem7elling-vintage-y2k-bench-barbour-style-2e16",
+   "url": "https://www.depop.com/products/fem7elling-vintage-y2k-bench-barbour-style-2e16/",
+   "checkedAt": "2026-12-03T23:46:20Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "hava_sxop-converse-x-neighborhood-black-hoodie-8e4b",
+   "key": "depop:hava_sxop-converse-x-neighborhood-black-hoodie-8e4b",
+   "url": "https://www.depop.com/products/hava_sxop-converse-x-neighborhood-black-hoodie-8e4b/",
+   "checkedAt": "2026-12-03T23:46:45Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "danteahim14-needles-black-t-shirt-with-green-808d",
+   "key": "depop:danteahim14-needles-black-t-shirt-with-green-808d",
+   "url": "https://www.depop.com/products/danteahim14-needles-black-t-shirt-with-green-808d/",
+   "checkedAt": "2026-12-03T23:47:06Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "modern_c-vintage-cyber-y2k-womens-christian-bffd",
+   "key": "depop:modern_c-vintage-cyber-y2k-womens-christian-bffd",
+   "url": "https://www.depop.com/products/modern_c-vintage-cyber-y2k-womens-christian-bffd/",
+   "checkedAt": "2026-12-03T23:47:25Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "lamodamarket-grey-beavis-and-butthead-crewneck-1de9",
+   "key": "depop:lamodamarket-grey-beavis-and-butthead-crewneck-1de9",
+   "url": "https://www.depop.com/products/lamodamarket-grey-beavis-and-butthead-crewneck-1de9/",
+   "checkedAt": "2026-12-03T23:47:44Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
