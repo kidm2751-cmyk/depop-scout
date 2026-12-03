@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261203-104658",
+ "finishedAt": "2026-12-03T10:47:52Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "chrds_ciaccio-salomon-xt-6-sneakers-in-us-773d",
+   "key": "depop:chrds_ciaccio-salomon-xt-6-sneakers-in-us-773d",
+   "url": "https://www.depop.com/products/chrds_ciaccio-salomon-xt-6-sneakers-in-us-773d/",
+   "checkedAt": "2026-12-03T10:47:30Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
