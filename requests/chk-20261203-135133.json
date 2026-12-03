@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261203-135133",
+ "finishedAt": "2026-12-03T13:52:45Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "fem7elling-vintage-y2k-bench-barbour-style-2e16",
+   "key": "depop:fem7elling-vintage-y2k-bench-barbour-style-2e16",
+   "url": "https://www.depop.com/products/fem7elling-vintage-y2k-bench-barbour-style-2e16/",
+   "checkedAt": "2026-12-03T13:52:23Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
