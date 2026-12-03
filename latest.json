@@ -6453,7 +6453,7 @@
  "depop:ishi_bei-navy-gray-starter-michigan-e3a7": {
   "brand": "Starter",
   "buyerFee": 1.7,
-  "checkedAt": "2026-12-03T15:45:57Z",
+  "checkedAt": "2026-12-03T18:14:41Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:ishi_bei-navy-gray-starter-michigan-e3a7",
@@ -6478,7 +6478,7 @@
  "depop:jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7": {
   "brand": "Burton",
   "buyerFee": 2.0,
-  "checkedAt": "2026-12-03T15:46:50Z",
+  "checkedAt": "2026-12-03T18:15:07Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
@@ -6801,11 +6801,11 @@
  "depop:karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f": {
   "brand": "Nanamica",
   "buyerFee": 2.45,
-  "checkedAt": "2026-12-03T14:25:55Z",
+  "checkedAt": "2026-12-03T18:14:09Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
-  "max": 47.67,
+  "max": 60.0,
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/49478294/4937628013_4e534e8a7eff4818bc277f3de98e483a/P0.jpg",
   "platform": "depop",
@@ -6821,7 +6821,7 @@
   "title": "Tan vintage Nanamica jacket in size S but fits like...",
   "totalCost": 42.52,
   "url": "https://www.depop.com/products/karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f/",
-  "verdict": "OK: 42.52 total is at or under your max 47.67"
+  "verdict": "OK: 42.52 total is at or under your max 60.00"
  },
  "depop:kasymeborjas14-ksubi-blue-denim-mini-skirt-162c": {
   "brand": "Ksubi",
@@ -7601,7 +7601,7 @@
  "depop:theresafin1-vintage-y2k-burton-snowboard-womens-304b": {
   "brand": "Burton",
   "buyerFee": 1.8,
-  "checkedAt": "2026-12-03T15:46:28Z",
+  "checkedAt": "2026-12-03T18:14:43Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:theresafin1-vintage-y2k-burton-snowboard-womens-304b",
@@ -7613,7 +7613,7 @@
   "seller": "theresafind",
   "shipping": 6.0,
   "shippingKnown": false,
-  "size": "S",
+  "size": "L",
   "slug": "theresafin1-vintage-y2k-burton-snowboard-womens-304b",
   "sold": false,
   "status": "ok",
