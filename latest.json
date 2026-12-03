@@ -5627,8 +5627,8 @@
  },
  "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e": {
   "brand": "Disney",
-  "buyerFee": 1.56,
-  "checkedAt": "2026-12-03T15:48:34Z",
+  "buyerFee": 1.5,
+  "checkedAt": "2026-12-03T18:16:56Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e",
@@ -5636,7 +5636,7 @@
   "ok": true,
   "photo": "https://media-photos.depop.com/r1/49197257/5091261965_edd45e3e35f448f0a758edb24760ec48/P0.jpg",
   "platform": "depop",
-  "price": 11.19,
+  "price": 9.99,
   "seller": "13_sells",
   "shipping": 8.0,
   "shippingKnown": false,
@@ -5644,11 +5644,11 @@
   "slug": "1z_sells-vintage-disney-goofy-hoodie-good-707e",
   "sold": false,
   "status": "ok",
-  "tax": 1.24,
+  "tax": 1.12,
   "title": "vintage disney goofy hoodie \n\n\ngood condition...",
-  "totalCost": 21.99,
+  "totalCost": 20.61,
   "url": "https://www.depop.com/products/1z_sells-vintage-disney-goofy-hoodie-good-707e/",
-  "verdict": "OK: 21.99 total is at or under your max 60.00"
+  "verdict": "OK: 20.61 total is at or under your max 60.00"
  },
  "depop:3rdeyethrifts_-vintage-undercover-wear-teal-slip": {
   "brand": "Undercover",
@@ -6403,7 +6403,7 @@
  "depop:icfuldbemid-nike-reversible-new-york-jets-b93a": {
   "brand": "Nike",
   "buyerFee": 2.2,
-  "checkedAt": "2026-12-03T15:01:19Z",
+  "checkedAt": "2026-12-03T18:16:30Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:icfuldbemid-nike-reversible-new-york-jets-b93a",
@@ -7401,7 +7401,7 @@
  "depop:seb_sellif-white-real-madrid-jersey-with-c949": {
   "brand": "Real Madrid",
   "buyerFee": 1.5,
-  "checkedAt": "2026-12-03T15:47:10Z",
+  "checkedAt": "2026-12-03T18:16:29Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:seb_sellif-white-real-madrid-jersey-with-c949",
@@ -7675,8 +7675,8 @@
  },
  "depop:tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8": {
   "brand": "FootJoy",
-  "buyerFee": 1.56,
-  "checkedAt": "2026-12-03T15:49:05Z",
+  "buyerFee": 1.5,
+  "checkedAt": "2026-12-03T18:17:29Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8",
@@ -7684,7 +7684,7 @@
   "ok": true,
   "photo": "https://media-photos.depop.com/r1/35285684/4907689999_77355ca6925443638f8dc4efefa4853f/P0.jpg",
   "platform": "depop",
-  "price": 11.2,
+  "price": 10.0,
   "seller": "thekikidee",
   "shipping": 8.0,
   "shippingKnown": false,
@@ -7692,11 +7692,11 @@
   "slug": "tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8",
   "sold": false,
   "status": "ok",
-  "tax": 1.24,
+  "tax": 1.12,
   "title": "Footjoy Vintage navy blue sweatshirt with white and...",
-  "totalCost": 22.0,
+  "totalCost": 20.62,
   "url": "https://www.depop.com/products/tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8/",
-  "verdict": "OK: 22.00 total is at or under your max 60.00"
+  "verdict": "OK: 20.62 total is at or under your max 60.00"
  },
  "depop:uiroin98-new-balance-2002r-black-sneakers-18f5": {
   "brand": "New Balance",
