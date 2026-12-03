@@ -6477,16 +6477,16 @@
  },
  "depop:jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7": {
   "brand": "Burton",
-  "buyerFee": 2.08,
-  "checkedAt": "2026-12-03T04:14:43Z",
+  "buyerFee": 2.0,
+  "checkedAt": "2026-12-03T06:42:52Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
-  "max": 23.69,
+  "max": 60.0,
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/499933322/4609408539_97849c1a6ebe4796b76518a4c763697c/P0.jpg",
   "platform": "depop",
-  "price": 21.7,
+  "price": 20.0,
   "seller": "jace_mhm",
   "shipping": 6.0,
   "shippingKnown": false,
@@ -6494,11 +6494,11 @@
   "slug": "jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
   "sold": false,
   "status": "ok",
-  "tax": 2.32,
+  "tax": 2.15,
   "title": "Y2K Burton snowboard shirt \nWoman\u2019s small \n\nFrom...",
-  "totalCost": 32.1,
+  "totalCost": 30.14,
   "url": "https://www.depop.com/products/jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7/",
-  "verdict": "TOO HIGH: 32.10 total is over your max 23.69"
+  "verdict": "OK: 30.14 total is at or under your max 60.00"
  },
  "depop:jadedcatt92j-agolde-light-wash-denim-jeans-8f6b": {
   "brand": "AGOLDE",
@@ -6976,11 +6976,11 @@
  "depop:makjylalevins-healing-hands-hh360-noah-cargo-e1a6": {
   "brand": "Healing Hands",
   "buyerFee": 1.5,
-  "checkedAt": "2026-12-03T02:52:33Z",
+  "checkedAt": "2026-12-03T06:43:34Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:makjylalevins-healing-hands-hh360-noah-cargo-e1a6",
-  "max": 26.8,
+  "max": 60.0,
   "ok": true,
   "photo": "https://media-photos.depop.com/r1/424309047/4899781021_12916c356a4147929eecffebde252bdf/P0.jpg",
   "platform": "depop",
@@ -6996,7 +6996,7 @@
   "title": "Healing Hands HH360\u00b0 Noah Cargo Scrub Pants Black...",
   "totalCost": 20.62,
   "url": "https://www.depop.com/products/makjylalevins-healing-hands-hh360-noah-cargo-e1a6/",
-  "verdict": "OK: 20.62 total is at or under your max 26.80"
+  "verdict": "OK: 20.62 total is at or under your max 60.00"
  },
  "depop:mgapaulina14-blue-denim-jeans-with-a-8211": {
   "brand": "RE/DONE",
@@ -7401,7 +7401,7 @@
  "depop:seb_sellif-white-real-madrid-jersey-with-c949": {
   "brand": "Real Madrid",
   "buyerFee": 1.5,
-  "checkedAt": "2026-12-03T03:45:51Z",
+  "checkedAt": "2026-12-03T06:43:14Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:seb_sellif-white-real-madrid-jersey-with-c949",
@@ -7601,7 +7601,7 @@
  "depop:theresafin1-vintage-y2k-burton-snowboard-womens-304b": {
   "brand": "Burton",
   "buyerFee": 1.8,
-  "checkedAt": "2026-12-03T03:46:57Z",
+  "checkedAt": "2026-12-03T06:42:29Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:theresafin1-vintage-y2k-burton-snowboard-womens-304b",
