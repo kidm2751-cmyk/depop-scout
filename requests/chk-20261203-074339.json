@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261203-074339",
+ "finishedAt": "2026-12-03T07:44:32Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "1z_sells-vintage-disney-goofy-hoodie-good-707e",
+   "key": "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e",
+   "url": "https://www.depop.com/products/1z_sells-vintage-disney-goofy-hoodie-good-707e/",
+   "checkedAt": "2026-12-03T07:44:10Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
