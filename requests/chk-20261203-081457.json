@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261203-081457",
+ "finishedAt": "2026-12-03T08:16:10Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "lamodamarket-grey-beavis-and-butthead-crewneck-1de9",
+   "key": "depop:lamodamarket-grey-beavis-and-butthead-crewneck-1de9",
+   "url": "https://www.depop.com/products/lamodamarket-grey-beavis-and-butthead-crewneck-1de9/",
+   "checkedAt": "2026-12-03T08:15:48Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
