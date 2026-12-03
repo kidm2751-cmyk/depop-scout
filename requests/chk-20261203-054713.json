@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261203-054713",
+ "finishedAt": "2026-12-03T05:48:08Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "dinguo627-kith-classics-gray-workout-hoodie-a162",
+   "key": "depop:dinguo627-kith-classics-gray-workout-hoodie-a162",
+   "url": "https://www.depop.com/products/dinguo627-kith-classics-gray-workout-hoodie-a162/",
+   "checkedAt": "2026-12-03T05:47:46Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
