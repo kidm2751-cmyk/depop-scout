@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261203-055203",
+ "finishedAt": "2026-12-03T05:53:46Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "shawndeanhillu-cleveland-cavaliers-red-black-ba46",
+   "key": "depop:shawndeanhillu-cleveland-cavaliers-red-black-ba46",
+   "url": "https://www.depop.com/products/shawndeanhillu-cleveland-cavaliers-red-black-ba46/",
+   "checkedAt": "2026-12-03T05:53:22Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
