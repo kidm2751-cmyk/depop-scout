@@ -1,0 +1,38 @@
+{
+ "ok": false,
+ "requestId": "chk-20261203-051442",
+ "finishedAt": "2026-12-03T05:16:23Z",
+ "checked": 3,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
+   "key": "depop:karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
+   "url": "https://www.depop.com/products/karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f/",
+   "checkedAt": "2026-12-03T05:15:19Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "makjylalevins-healing-hands-hh360-noah-cargo-e1a6",
+   "key": "depop:makjylalevins-healing-hands-hh360-noah-cargo-e1a6",
+   "url": "https://www.depop.com/products/makjylalevins-healing-hands-hh360-noah-cargo-e1a6/",
+   "checkedAt": "2026-12-03T05:15:41Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "shawndeanhillu-cleveland-cavaliers-red-black-ba46",
+   "key": "depop:shawndeanhillu-cleveland-cavaliers-red-black-ba46",
+   "url": "https://www.depop.com/products/shawndeanhillu-cleveland-cavaliers-red-black-ba46/",
+   "checkedAt": "2026-12-03T05:16:03Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
