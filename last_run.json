@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261203-090526",
- "finishedAt": "2026-12-03T09:07:08Z",
+ "requestId": "chk-20261203-090711",
+ "finishedAt": "2026-12-03T09:08:22Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "shawndeanhillu-cleveland-cavaliers-red-black-ba46",
-   "key": "depop:shawndeanhillu-cleveland-cavaliers-red-black-ba46",
-   "url": "https://www.depop.com/products/shawndeanhillu-cleveland-cavaliers-red-black-ba46/",
-   "checkedAt": "2026-12-03T09:06:43Z",
+   "slug": "theresafin1-vintage-y2k-burton-snowboard-womens-304b",
+   "key": "depop:theresafin1-vintage-y2k-burton-snowboard-womens-304b",
+   "url": "https://www.depop.com/products/theresafin1-vintage-y2k-burton-snowboard-womens-304b/",
+   "checkedAt": "2026-12-03T09:08:00Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
