@@ -5627,8 +5627,8 @@
  },
  "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e": {
   "brand": "Disney",
-  "buyerFee": 1.5,
-  "checkedAt": "2026-12-03T20:54:27Z",
+  "buyerFee": 1.56,
+  "checkedAt": "2026-12-03T23:21:59Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e",
@@ -5636,7 +5636,7 @@
   "ok": true,
   "photo": "https://media-photos.depop.com/r1/49197257/5091261965_edd45e3e35f448f0a758edb24760ec48/P0.jpg",
   "platform": "depop",
-  "price": 9.99,
+  "price": 11.19,
   "seller": "13_sells",
   "shipping": 8.0,
   "shippingKnown": false,
@@ -5644,11 +5644,11 @@
   "slug": "1z_sells-vintage-disney-goofy-hoodie-good-707e",
   "sold": false,
   "status": "ok",
-  "tax": 1.12,
+  "tax": 1.24,
   "title": "vintage disney goofy hoodie \n\n\ngood condition...",
-  "totalCost": 20.61,
+  "totalCost": 21.99,
   "url": "https://www.depop.com/products/1z_sells-vintage-disney-goofy-hoodie-good-707e/",
-  "verdict": "OK: 20.61 total is at or under your max 60.00"
+  "verdict": "OK: 21.99 total is at or under your max 60.00"
  },
  "depop:3rdeyethrifts_-vintage-undercover-wear-teal-slip": {
   "brand": "Undercover",
@@ -6477,8 +6477,8 @@
  },
  "depop:jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7": {
   "brand": "Burton",
-  "buyerFee": 2.0,
-  "checkedAt": "2026-12-03T20:54:25Z",
+  "buyerFee": 2.08,
+  "checkedAt": "2026-12-03T23:21:36Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
@@ -6486,7 +6486,7 @@
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/499933322/4609408539_97849c1a6ebe4796b76518a4c763697c/P0.jpg",
   "platform": "depop",
-  "price": 20.0,
+  "price": 21.7,
   "seller": "jace_mhm",
   "shipping": 6.0,
   "shippingKnown": false,
@@ -6494,11 +6494,11 @@
   "slug": "jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
   "sold": false,
   "status": "ok",
-  "tax": 2.15,
+  "tax": 2.32,
   "title": "Y2K Burton snowboard shirt \nWoman\u2019s small \n\nFrom...",
-  "totalCost": 30.14,
+  "totalCost": 32.1,
   "url": "https://www.depop.com/products/jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7/",
-  "verdict": "OK: 30.14 total is at or under your max 60.00"
+  "verdict": "OK: 32.10 total is at or under your max 60.00"
  },
  "depop:jadedcatt92j-agolde-light-wash-denim-jeans-8f6b": {
   "brand": "AGOLDE",
@@ -7425,8 +7425,8 @@
  },
  "depop:shawndeanhillu-cleveland-cavaliers-red-black-ba46": {
   "brand": "NBA",
-  "buyerFee": 1.5,
-  "checkedAt": "2026-12-03T20:54:29Z",
+  "buyerFee": 1.56,
+  "checkedAt": "2026-12-03T23:22:19Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:shawndeanhillu-cleveland-cavaliers-red-black-ba46",
@@ -7434,7 +7434,7 @@
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/204440345/4071859487_72f6601980004898b9f5249ba2c459e7/P0.jpg",
   "platform": "depop",
-  "price": 10.0,
+  "price": 11.2,
   "seller": "shawndeanhill897",
   "shipping": 8.0,
   "shippingKnown": false,
@@ -7442,11 +7442,11 @@
   "slug": "shawndeanhillu-cleveland-cavaliers-red-black-ba46",
   "sold": false,
   "status": "ok",
-  "tax": 1.12,
+  "tax": 1.24,
   "title": "Cleveland Cavaliers red + black jacket Size S #NBA...",
-  "totalCost": 20.62,
+  "totalCost": 22.0,
   "url": "https://www.depop.com/products/shawndeanhillu-cleveland-cavaliers-red-black-ba46/",
-  "verdict": "OK: 20.62 total is at or under your max 60.00"
+  "verdict": "OK: 22.00 total is at or under your max 60.00"
  },
  "depop:svwvn_242-rab-purple-blue-windbreaker-efc3": {
   "brand": "Rab",
@@ -7601,7 +7601,7 @@
  "depop:theresafin1-vintage-y2k-burton-snowboard-womens-304b": {
   "brand": "Burton",
   "buyerFee": 1.88,
-  "checkedAt": "2026-12-03T20:53:07Z",
+  "checkedAt": "2026-12-03T23:21:03Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:theresafin1-vintage-y2k-burton-snowboard-womens-304b",
@@ -7613,7 +7613,7 @@
   "seller": "theresafind",
   "shipping": 6.0,
   "shippingKnown": false,
-  "size": "S",
+  "size": "M",
   "slug": "theresafin1-vintage-y2k-burton-snowboard-womens-304b",
   "sold": false,
   "status": "ok",
