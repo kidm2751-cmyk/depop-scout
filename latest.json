@@ -5627,8 +5627,8 @@
  },
  "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e": {
   "brand": "Disney",
-  "buyerFee": 1.56,
-  "checkedAt": "2026-12-03T01:20:41Z",
+  "buyerFee": 1.5,
+  "checkedAt": "2026-12-03T04:45:42Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e",
@@ -5636,7 +5636,7 @@
   "ok": true,
   "photo": "https://media-photos.depop.com/r1/49197257/5091261965_edd45e3e35f448f0a758edb24760ec48/P0.jpg",
   "platform": "depop",
-  "price": 11.19,
+  "price": 9.99,
   "seller": "13_sells",
   "shipping": 8.0,
   "shippingKnown": false,
@@ -5644,11 +5644,11 @@
   "slug": "1z_sells-vintage-disney-goofy-hoodie-good-707e",
   "sold": false,
   "status": "ok",
-  "tax": 1.24,
+  "tax": 1.12,
   "title": "vintage disney goofy hoodie \n\n\ngood condition...",
-  "totalCost": 21.99,
+  "totalCost": 20.61,
   "url": "https://www.depop.com/products/1z_sells-vintage-disney-goofy-hoodie-good-707e/",
-  "verdict": "OK: 21.99 total is at or under your max 60.00"
+  "verdict": "OK: 20.61 total is at or under your max 60.00"
  },
  "depop:3rdeyethrifts_-vintage-undercover-wear-teal-slip": {
   "brand": "Undercover",
@@ -6003,7 +6003,7 @@
  "depop:cocomnaps-apple-bottom-jeans-size-56-6a8e": {
   "brand": "Apple Bottoms",
   "buyerFee": 1.75,
-  "checkedAt": "2026-12-03T02:28:09Z",
+  "checkedAt": "2026-12-03T04:45:20Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:cocomnaps-apple-bottom-jeans-size-56-6a8e",
@@ -6453,7 +6453,7 @@
  "depop:ishi_bei-navy-gray-starter-michigan-e3a7": {
   "brand": "Starter",
   "buyerFee": 1.7,
-  "checkedAt": "2026-12-03T02:16:41Z",
+  "checkedAt": "2026-12-03T04:45:19Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:ishi_bei-navy-gray-starter-michigan-e3a7",
@@ -6951,7 +6951,7 @@
  "depop:ma6as_hustle-bear-the-beams-gray-945b": {
   "brand": "Shoe the Bear",
   "buyerFee": 1.4,
-  "checkedAt": "2026-12-03T02:16:22Z",
+  "checkedAt": "2026-12-03T04:44:57Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:ma6as_hustle-bear-the-beams-gray-945b",
@@ -7726,7 +7726,7 @@
  "depop:v_rguyen23-pleasures-black-t-shirt-new-without-05ec": {
   "brand": "Pleasures Now",
   "buyerFee": 1.4,
-  "checkedAt": "2026-12-03T02:15:51Z",
+  "checkedAt": "2026-12-03T04:44:25Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:v_rguyen23-pleasures-black-t-shirt-new-without-05ec",
