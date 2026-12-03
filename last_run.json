@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261203-085903",
- "finishedAt": "2026-12-03T09:00:12Z",
+ "requestId": "chk-20261203-090028",
+ "finishedAt": "2026-12-03T09:01:30Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "kasymeborjas14-ksubi-blue-denim-mini-skirt-162c",
-   "key": "depop:kasymeborjas14-ksubi-blue-denim-mini-skirt-162c",
-   "url": "https://www.depop.com/products/kasymeborjas14-ksubi-blue-denim-mini-skirt-162c/",
-   "checkedAt": "2026-12-03T08:59:48Z",
+   "slug": "lamodamarket-grey-beavis-and-butthead-crewneck-1de9",
+   "key": "depop:lamodamarket-grey-beavis-and-butthead-crewneck-1de9",
+   "url": "https://www.depop.com/products/lamodamarket-grey-beavis-and-butthead-crewneck-1de9/",
+   "checkedAt": "2026-12-03T09:01:08Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
