@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261203-054949",
- "finishedAt": "2026-12-03T05:50:46Z",
+ "requestId": "chk-20261203-055055",
+ "finishedAt": "2026-12-03T05:51:50Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
-   "key": "depop:karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f",
-   "url": "https://www.depop.com/products/karlaalonso0o-tan-vintage-nanamica-jacket-in-dc0f/",
-   "checkedAt": "2026-12-03T05:50:25Z",
+   "slug": "makjylalevins-healing-hands-hh360-noah-cargo-e1a6",
+   "key": "depop:makjylalevins-healing-hands-hh360-noah-cargo-e1a6",
+   "url": "https://www.depop.com/products/makjylalevins-healing-hands-hh360-noah-cargo-e1a6/",
+   "checkedAt": "2026-12-03T05:51:28Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
