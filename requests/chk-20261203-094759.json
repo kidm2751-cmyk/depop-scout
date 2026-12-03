@@ -1,0 +1,58 @@
+{
+ "ok": false,
+ "requestId": "chk-20261203-094759",
+ "finishedAt": "2026-12-03T09:50:53Z",
+ "checked": 5,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "cocomnaps-apple-bottom-jeans-size-56-6a8e",
+   "key": "depop:cocomnaps-apple-bottom-jeans-size-56-6a8e",
+   "url": "https://www.depop.com/products/cocomnaps-apple-bottom-jeans-size-56-6a8e/",
+   "checkedAt": "2026-12-03T09:49:12Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "orbitalplus3time-brown-cable-knit-quarter-zip-ba9a",
+   "key": "depop:orbitalplus3time-brown-cable-knit-quarter-zip-ba9a",
+   "url": "https://www.depop.com/products/orbitalplus3time-brown-cable-knit-quarter-zip-ba9a/",
+   "checkedAt": "2026-12-03T09:49:36Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "dinguo627-kith-classics-gray-workout-hoodie-a162",
+   "key": "depop:dinguo627-kith-classics-gray-workout-hoodie-a162",
+   "url": "https://www.depop.com/products/dinguo627-kith-classics-gray-workout-hoodie-a162/",
+   "checkedAt": "2026-12-03T09:49:55Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "1z_sells-vintage-disney-goofy-hoodie-good-707e",
+   "key": "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e",
+   "url": "https://www.depop.com/products/1z_sells-vintage-disney-goofy-hoodie-good-707e/",
+   "checkedAt": "2026-12-03T09:50:17Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "shawndeanhillu-cleveland-cavaliers-red-black-ba46",
+   "key": "depop:shawndeanhillu-cleveland-cavaliers-red-black-ba46",
+   "url": "https://www.depop.com/products/shawndeanhillu-cleveland-cavaliers-red-black-ba46/",
+   "checkedAt": "2026-12-03T09:50:35Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
