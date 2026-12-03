@@ -1,33 +1,18 @@
 {
- "ok": true,
- "requestId": "chk-20261203-184409",
- "finishedAt": "2026-12-03T18:44:57Z",
+ "ok": false,
+ "requestId": "chk-20261203-191428",
+ "finishedAt": "2026-12-03T19:22:08Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "avriepeck-salomon-orange-puffer-jacket-size-2f1d",
-   "key": "depop:avriepeck-salomon-orange-puffer-jacket-size-2f1d",
-   "url": "https://www.depop.com/products/avriepeck-salomon-orange-puffer-jacket-size-2f1d/",
-   "checkedAt": "2026-12-03T18:44:56Z",
-   "ok": true,
-   "status": "ok",
-   "sold": false,
-   "inStock": true,
-   "title": "Salomon orange puffer jacket Size M runs small...",
-   "brand": "Salomon",
-   "price": 13.0,
-   "shipping": 12.0,
-   "shippingKnown": false,
-   "buyerFee": 1.65,
-   "tax": 1.43,
-   "totalCost": 28.08,
-   "size": "XXL",
-   "condition": "Used",
-   "seller": "avriepeck",
-   "photo": "https://media-photos.depop.com/b1/14387808/3463308113_cfaa748eec91444f8abcd9167337b37f/P0.jpg",
-   "max": 16.34,
-   "verdict": "TOO HIGH: 28.08 total is over your max 16.34"
+   "slug": "isaacstohed-vintage-independent-trucks-tank-top-aa51",
+   "key": "depop:isaacstohed-vintage-independent-trucks-tank-top-aa51",
+   "url": "https://www.depop.com/products/isaacstohed-vintage-independent-trucks-tank-top-aa51/",
+   "checkedAt": "2026-12-03T19:21:47Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
   }
  ]
 }
