@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261204-013230",
+ "finishedAt": "2026-12-04T01:33:24Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6",
+   "key": "depop:jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6",
+   "url": "https://www.depop.com/products/jikariahjriel-rocawear-burgundy-jacket-with-gold-40e6/",
+   "checkedAt": "2026-12-04T01:33:01Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
