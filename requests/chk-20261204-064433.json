@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261204-064433",
+ "finishedAt": "2026-12-04T06:45:22Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "daenaclo2et-house-of-cb-blue-sequin-5193",
+   "key": "depop:daenaclo2et-house-of-cb-blue-sequin-5193",
+   "url": "https://www.depop.com/products/daenaclo2et-house-of-cb-blue-sequin-5193/",
+   "checkedAt": "2026-12-04T06:45:01Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
