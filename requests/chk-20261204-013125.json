@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261204-013125",
+ "finishedAt": "2026-12-04T01:32:21Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "verungyte70-alo-yoga-black-airbrush-goddess-f120",
+   "key": "depop:verungyte70-alo-yoga-black-airbrush-goddess-f120",
+   "url": "https://www.depop.com/products/verungyte70-alo-yoga-black-airbrush-goddess-f120/",
+   "checkedAt": "2026-12-04T01:31:58Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
