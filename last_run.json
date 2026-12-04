@@ -1,15 +1,15 @@
 {
  "ok": false,
- "requestId": "chk-20261204-064630",
- "finishedAt": "2026-12-04T06:47:31Z",
+ "requestId": "chk-20261204-064736",
+ "finishedAt": "2026-12-04T06:48:48Z",
  "checked": 1,
  "items": [
   {
    "platform": "depop",
-   "slug": "theresafin1-vintage-y2k-burton-snowboard-womens-304b",
-   "key": "depop:theresafin1-vintage-y2k-burton-snowboard-womens-304b",
-   "url": "https://www.depop.com/products/theresafin1-vintage-y2k-burton-snowboard-womens-304b/",
-   "checkedAt": "2026-12-04T06:47:07Z",
+   "slug": "v_rguyen23-pleasures-black-t-shirt-new-without-05ec",
+   "key": "depop:v_rguyen23-pleasures-black-t-shirt-new-without-05ec",
+   "url": "https://www.depop.com/products/v_rguyen23-pleasures-black-t-shirt-new-without-05ec/",
+   "checkedAt": "2026-12-04T06:48:24Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
