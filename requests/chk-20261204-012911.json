@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261204-012911",
+ "finishedAt": "2026-12-04T01:30:16Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "chrisdgalsss-nfl-detroit-lions-blue-jersey-7885",
+   "key": "depop:chrisdgalsss-nfl-detroit-lions-blue-jersey-7885",
+   "url": "https://www.depop.com/products/chrisdgalsss-nfl-detroit-lions-blue-jersey-7885/",
+   "checkedAt": "2026-12-04T01:29:54Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
