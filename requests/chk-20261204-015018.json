@@ -1,0 +1,58 @@
+{
+ "ok": false,
+ "requestId": "chk-20261204-015018",
+ "finishedAt": "2026-12-04T02:05:20Z",
+ "checked": 5,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
+   "key": "depop:jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
+   "url": "https://www.depop.com/products/jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7/",
+   "checkedAt": "2026-12-04T02:03:35Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "1z_sells-vintage-disney-goofy-hoodie-good-707e",
+   "key": "depop:1z_sells-vintage-disney-goofy-hoodie-good-707e",
+   "url": "https://www.depop.com/products/1z_sells-vintage-disney-goofy-hoodie-good-707e/",
+   "checkedAt": "2026-12-04T02:04:03Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "shawndeanhillu-cleveland-cavaliers-red-black-ba46",
+   "key": "depop:shawndeanhillu-cleveland-cavaliers-red-black-ba46",
+   "url": "https://www.depop.com/products/shawndeanhillu-cleveland-cavaliers-red-black-ba46/",
+   "checkedAt": "2026-12-04T02:04:23Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8",
+   "key": "depop:tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8",
+   "url": "https://www.depop.com/products/tuekdougan-footjoy-vintage-navy-blue-sweatshirt-86a8/",
+   "checkedAt": "2026-12-04T02:04:44Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  },
+  {
+   "platform": "depop",
+   "slug": "jamesy_roy06-black-white-margaritaville-jimmy-59eb",
+   "key": "depop:jamesy_roy06-black-white-margaritaville-jimmy-59eb",
+   "url": "https://www.depop.com/products/jamesy_roy06-black-white-margaritaville-jimmy-59eb/",
+   "checkedAt": "2026-12-04T02:05:02Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
