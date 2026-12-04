@@ -1,7 +1,7 @@
 {
  "ok": false,
- "requestId": "chk-20261204-161644",
- "finishedAt": "2026-12-04T16:18:12Z",
+ "requestId": "chk-20261204-164400",
+ "finishedAt": "2026-12-04T16:45:01Z",
  "checked": 1,
  "items": [
   {
@@ -9,7 +9,7 @@
    "slug": "jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
    "key": "depop:jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7",
    "url": "https://www.depop.com/products/jace2mhm-y2k-burton-snowboard-graphic-shirt-6ef7/",
-   "checkedAt": "2026-12-04T16:17:45Z",
+   "checkedAt": "2026-12-04T16:44:40Z",
    "ok": false,
    "status": "not_found",
    "error": "Couldn't read this listing (removed, or Depop changed its page)."
