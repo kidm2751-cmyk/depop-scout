@@ -6103,7 +6103,7 @@
  "depop:daenaclo2et-house-of-cb-blue-sequin-5193": {
   "brand": "House of CB",
   "buyerFee": 1.4,
-  "checkedAt": "2026-12-03T22:51:57Z",
+  "checkedAt": "2026-12-04T01:46:16Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:daenaclo2et-house-of-cb-blue-sequin-5193",
@@ -6453,7 +6453,7 @@
  "depop:ishi_bei-navy-gray-starter-michigan-e3a7": {
   "brand": "Starter",
   "buyerFee": 1.7,
-  "checkedAt": "2026-12-03T22:52:28Z",
+  "checkedAt": "2026-12-04T01:46:17Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:ishi_bei-navy-gray-starter-michigan-e3a7",
@@ -6465,7 +6465,7 @@
   "seller": "ishi_boi",
   "shipping": 6.0,
   "shippingKnown": false,
-  "size": "S",
+  "size": "XXL",
   "slug": "ishi_bei-navy-gray-starter-michigan-e3a7",
   "sold": false,
   "status": "ok",
@@ -7401,7 +7401,7 @@
  "depop:seb_sellif-white-real-madrid-jersey-with-c949": {
   "brand": "Real Madrid",
   "buyerFee": 1.5,
-  "checkedAt": "2026-12-03T23:16:11Z",
+  "checkedAt": "2026-12-04T01:46:20Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:seb_sellif-white-real-madrid-jersey-with-c949",
@@ -7725,8 +7725,8 @@
  },
  "depop:v_rguyen23-pleasures-black-t-shirt-new-without-05ec": {
   "brand": "Pleasures Now",
-  "buyerFee": 1.46,
-  "checkedAt": "2026-12-03T22:55:11Z",
+  "buyerFee": 1.4,
+  "checkedAt": "2026-12-04T01:45:45Z",
   "condition": "Used",
   "inStock": true,
   "key": "depop:v_rguyen23-pleasures-black-t-shirt-new-without-05ec",
@@ -7734,7 +7734,7 @@
   "ok": true,
   "photo": "https://media-photos.depop.com/b1/345072715/4865193460_054c140be11c49078eeb88fe13042d0b/P0.jpg",
   "platform": "depop",
-  "price": 9.1,
+  "price": 8.0,
   "seller": "v_nguyen23",
   "shipping": 6.0,
   "shippingKnown": false,
@@ -7742,11 +7742,11 @@
   "slug": "v_rguyen23-pleasures-black-t-shirt-new-without-05ec",
   "sold": false,
   "status": "ok",
-  "tax": 1.03,
+  "tax": 0.92,
   "title": "Pleasures black t-shirt, new without tags, size L...",
-  "totalCost": 17.58,
+  "totalCost": 16.32,
   "url": "https://www.depop.com/products/v_rguyen23-pleasures-black-t-shirt-new-without-05ec/",
-  "verdict": "OK: 17.58 total is at or under your max 60.00"
+  "verdict": "OK: 16.32 total is at or under your max 60.00"
  },
  "depop:vaztarius-eddie-bauer-grey-1936-skyliner-a6e7": {
   "brand": "Eddie Bauer",
