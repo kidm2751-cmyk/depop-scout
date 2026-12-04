@@ -1,0 +1,18 @@
+{
+ "ok": false,
+ "requestId": "chk-20261204-062159",
+ "finishedAt": "2026-12-04T06:22:53Z",
+ "checked": 1,
+ "items": [
+  {
+   "platform": "depop",
+   "slug": "phaebe359-polo-ralph-lauren-bear-long-0502",
+   "key": "depop:phaebe359-polo-ralph-lauren-bear-long-0502",
+   "url": "https://www.depop.com/products/phaebe359-polo-ralph-lauren-bear-long-0502/",
+   "checkedAt": "2026-12-04T06:22:31Z",
+   "ok": false,
+   "status": "not_found",
+   "error": "Couldn't read this listing (removed, or Depop changed its page)."
+  }
+ ]
+}
